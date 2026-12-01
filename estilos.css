@@ -288,12 +288,82 @@ nav a{
     font-family:'Gliker', sans-serif;
 }
 
+.contenedor-nosotros{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:stretch;
+
+    gap:40px;
+
+    max-width:1400px;
+
+    margin:auto;
+}
+
+.texto-nosotros{
+
+    flex:1.4;
+}
+
+.texto-nosotros p{
+
+    margin-bottom:12px;
+
+    line-height:1.8;
+
+    font-size:18px;
+    text-align:justify;
+
+}
+
 .nosotros p{
 
     font-size:18px;
 
     line-height:1.8;
 }
+
+.imagen-nosotros{
+
+    flex:1;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+}
+
+.imagen-nosotros{
+
+    overflow:hidden;
+
+    border-radius:20px;
+}
+
+.imagen-nosotros img{
+
+    width:100%;
+
+    max-width:550px;
+
+    border-radius:20px;
+
+    transition:all 0.6s ease;
+
+    box-shadow:0 10px 25px rgba(0,0,0,.10);
+}
+
+.imagen-nosotros:hover img{
+
+    transform:scale(1.08);
+
+    box-shadow:0 20px 40px rgba(0,0,0,.20);
+}
+
 
 /* CONTACTO */
 
@@ -609,6 +679,39 @@ hr{
     .btn-header{
 
         display:none;
+    }
+
+    .contenedor-nosotros{
+
+    flex-direction:column;
+    gap:40px;
+
+    }
+
+    .texto-nosotros{
+
+    width:100%;
+    }
+
+    .texto-nosotros p{
+
+    text-align:left;
+
+    font-size:16px;
+    }
+
+    .imagen-nosotros{
+
+    width:100%;
+
+    margin-top:0;
+    }
+
+    .imagen-nosotros img{
+
+    width:100%;
+
+    max-width:450px;
     }
 
     .contenido-hero h1{
