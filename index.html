@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MAGNIA | Soluciones Empresariales</title>
+
+    <link rel="stylesheet" href="estilos.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Open sans:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+</head>
+
+
+<body>
+
+    <!-- HEADER -->
+    <header>
+
+        <div class="logo">
+
+    <img src="img/logo.png" alt="MAGNIA S.A.S">
+
+    <h2>MAGNIA S.A.S<span></span></h2>
+
+</div>
+
+        <nav>
+            <ul>
+                <li><a href="#">Quiénes somos</a></li>
+                <li class="dropdown">
+              <a href="#" class="dropdown-btn">
+              Servicios
+            <span class="arrow">▼</span>
+          </a>
+          <ul class="submenu">
+        <li>
+            <a href="#">Publicidad</a>
+        </li>
+
+        <li>
+            <a href="#">Consultoria empresarial y Marketing</a>
+        </li>
+        <li>
+            <a href="#">Consultoria juridica</a>
+        </li>
+    </ul>
+</li>
+                <li><a href="#">Nuestro trabajo</a></li>
+                <li><a href="#">Contacto</a></li>
+                <li><a href="#">Cursos</a></li>
+            </ul>
+        </nav>
+
+        <a href="#" class="btn-header">Contáctanos →</a>
+
+    </header>
+
+    <!-- HERO -->
+
+    <section class="hero">
+
+        <div class="overlay"></div>
+
+        <div class="contenido-hero">
+
+            <span class="subtitulo">
+                SOLUCIONES QUE MUEVEN NEGOCIOS
+            </span>
+
+            <h1>
+                HACEMOS QUE<br>
+                LAS IDEAS <span>avancen.</span>
+            </h1>
+
+            <p>
+                Estrategias, creatividad y tecnología para llevar tu empresa
+                al siguiente nivel.
+            </p>
+
+            <a href="#" class="btn-principal">Descubre lo que hacemos  →</a>
+
+        </div>
+
+    </section>
+
+    <!-- SECCIÓN QUIÉNES SOMOS -->
+
+    <section class="nosotros">
+
+        <div class="contenedor">
+
+            <h2>¿Quiénes somos?</h2>
+
+            <p>
+                En MAGNIA Soluciones Empresariales SAS acompañamos a empresas
+                y emprendedores en la transformación de sus procesos mediante
+                soluciones estratégicas, tecnológicas e innovadoras.
+            </p>
+
+        </div>
+
+    </section>
+
+    <!-- FOOTER SUPERIOR -->
+
+    <section class="contacto">
+
+        <div class="contenedor">
+
+            <h2>
+                Empieza con un <span>hola.</span>
+            </h2>
+
+            <p>
+                Cuéntanos qué quieres lograr.
+                Nos encantará pensar en grande contigo.
+            </p>
+
+            <a href="#" class="btn-whatsapp">
+                Escríbenos por WhatsApp ↗
+            </a>
+
+            <div class="datos-contacto">
+
+                <span>+57 300 123 4567</span>
+                <span>•</span>
+                <span>hola@magnia.com</span>
+                <span>•</span>
+                <span>Colombia</span>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- FOOTER -->
+
+    <footer>
+
+        <div class="footer-contenedor">
+
+            <div class="footer-logo">
+
+                <img src="img/logo.png" alt="MAGNIA">
+
+                <div>
+
+                    <h3>MAGNIA.</h3>
+
+                    <p>
+                        Soluciones empresariales
+                        con visión de futuro.
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <div class="redes">
+
+                <a href="#">TikTok</a>
+                <a href="#">Instagram</a>
+                <a href="#">WhatsApp</a>
+                <a href="#">Facebook</a>
+
+            </div>
+
+        </div>
+
+        <hr>
+
+        <div class="footer-bottom">
+
+            <p>© 2026 MAGNIA. Todos los derechos reservados.</p>
+
+            <p>Hecho con propósito en Colombia</p>
+
+        </div>
+
+    </footer>
+
+    <script>
+
+const dropdown = document.querySelector(".dropdown");
+const boton = document.querySelector(".dropdown-btn");
+
+boton.addEventListener("click", function(e){
+
+    e.preventDefault();
+
+    dropdown.classList.toggle("active");
+
+});
+
+</script>
+
+</body>
+
+</html>
