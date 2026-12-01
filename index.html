@@ -27,6 +27,12 @@
 
 </div>
 
+<div class="menu-toggle">
+
+    ☰
+
+</div>
+
         <nav>
             <ul>
                 <li><a href="#">Quiénes somos</a></li>
@@ -194,6 +200,22 @@ boton.addEventListener("click", function(e){
     e.preventDefault();
 
     dropdown.classList.toggle("active");
+
+});
+
+</script>
+
+<script>
+
+const menuToggle =
+document.querySelector(".menu-toggle");
+
+const nav =
+document.querySelector("nav");
+
+menuToggle.addEventListener("click", () => {
+
+    nav.classList.toggle("active");
 
 });
 
