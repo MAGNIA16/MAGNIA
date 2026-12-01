@@ -63,19 +63,15 @@ nav{
 
 .menu-toggle{
 
-    display:block;
+    display:none;
 
     font-size:38px;
-
-    cursor:pointer;
-
-    color:#0D3B39;
-
-    font-weight:bold;
 
     margin-left:auto;
 
     padding-right:10px;
+
+    cursor:pointer;
 }
 
 .logo img{
@@ -465,7 +461,7 @@ nav a{
 
 .dropdown.active .submenu{
 
-    max-height:200px;
+    max-height:500px;
 }
 
 .dropdown.active .arrow{
@@ -566,6 +562,13 @@ hr{
 /* RESPONSIVE */
 
 @media(max-width:900px){
+
+    header{
+
+        display:flex;
+
+        justify-content:space-between;
+    }
 
     .menu-toggle{
 
