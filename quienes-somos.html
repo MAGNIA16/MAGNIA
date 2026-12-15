@@ -16,6 +16,35 @@
 
 </head>
 
+<!-- TARJETAS INTERACTIVAS MAGNIA -->
+
+<script>
+
+document.addEventListener("DOMContentLoaded", function() {
+
+    const tarjetas = document.querySelectorAll(".tarjeta-valor");
+
+    tarjetas.forEach(function(tarjeta) {
+
+        tarjeta.addEventListener("click", function() {
+
+            // Activar o desactivar el giro
+            const estaGirada = tarjeta.classList.toggle("girada");
+
+            // Actualizar estado del botón
+            tarjeta.setAttribute(
+                "aria-pressed",
+                String(estaGirada)
+            );
+
+        });
+
+    });
+
+});
+
+</script>
+
 <body>
 
     <!-- HEADER -->

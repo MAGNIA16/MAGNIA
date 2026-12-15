@@ -3228,3 +3228,67 @@ footer hr {
     }
 
 }
+
+/* =====================================
+   GIRO DE VALORES EN CELULARES
+===================================== */
+
+/* PERMITIR INTERACCION TACTIL */
+
+.tarjeta-valor {
+
+    cursor: pointer;
+
+    touch-action: manipulation;
+
+    -webkit-tap-highlight-color: transparent;
+
+}
+
+/* GIRO AL TOCAR LA TARJETA */
+
+.tarjeta-valor.girada .valor-interior {
+
+    transform: rotateY(180deg);
+
+}
+
+/* CONSERVAR EL EFECTO 3D */
+
+.valor-interior {
+
+    transform-style: preserve-3d;
+
+    -webkit-transform-style: preserve-3d;
+
+}
+
+/* OCULTAR LA CARA CONTRARIA */
+
+.valor-frente,
+.valor-atras {
+
+    backface-visibility: hidden;
+
+    -webkit-backface-visibility: hidden;
+
+}
+
+/* AJUSTES PARA CELULARES */
+
+@media (max-width: 650x) {
+
+    .tarjeta-valor {
+
+       perspective: 1000px;
+
+        -wekit-perspective: 1000px;
+
+    }
+
+   .valor-interior {
+
+        transition: transform 0.7s ease;
+
+    }
+}
