@@ -1,0 +1,1193 @@
+/* =====================================
+   MAGNIA - QUIENES SOMOS
+===================================== */
+
+
+/* TIPOGRAFÍA */
+
+@font-face {
+
+    font-family: 'Gliker';
+
+    src: url('./fonts/Gliker-Bold.ttf') format('truetype');
+
+    font-weight: normal;
+
+    font-style: normal;
+
+}
+
+
+/* CONFIGURACIÓN GENERAL */
+
+* {
+
+    margin: 0;
+
+    padding: 0;
+
+    box-sizing: border-box;
+
+    font-family: Arial, sans-serif;
+
+}
+
+
+:root {
+
+    --verde: #9CCB3B;
+
+    --verde-oscuro: #0D3B39;
+
+    --turquesa: #176E74;
+
+    --blanco: #ffffff;
+
+    --fondo: #F5F9F7;
+
+}
+
+
+html {
+
+    scroll-behavior: smooth;
+
+}
+
+
+body {
+
+    background: var(--blanco);
+
+    overflow-x: hidden;
+
+}
+
+
+img {
+
+    max-width: 100%;
+
+    height: auto;
+
+}
+
+
+/* =====================================
+   HEADER
+===================================== */
+
+header {
+
+    width: 100%;
+
+    min-height: 90px;
+
+    display: flex;
+
+    align-items: center;
+
+    padding: 15px 5%;
+
+    background: white;
+
+    position: relative;
+
+    z-index: 1000;
+
+}
+
+
+.logo {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 15px;
+
+}
+
+
+.logo img {
+
+    height: 48px;
+
+    width: auto;
+
+}
+
+
+.logo h2 {
+
+    font-family: 'Gliker', sans-serif;
+
+    font-size: 20px;
+
+    color: #0f2230;
+
+}
+
+
+nav {
+
+    margin-left: auto;
+
+}
+
+
+nav ul {
+
+    display: flex;
+
+    align-items: center;
+
+    list-style: none;
+
+    gap: 25px;
+
+}
+
+
+nav a {
+
+    text-decoration: none;
+
+    color: #222;
+
+    font-weight: 700;
+
+    font-size: 15px;
+
+    transition: color 0.3s;
+
+}
+
+
+nav a:hover {
+
+    color: var(--turquesa);
+
+}
+
+
+.btn-header {
+
+    background: var(--turquesa);
+
+    color: white;
+
+    padding: 12px 25px;
+
+    text-decoration: none;
+
+    border-radius: 8px;
+
+    margin-left: 25px;
+
+    white-space: nowrap;
+
+}
+
+
+.menu-toggle {
+
+    display: none;
+
+    font-size: 35px;
+
+    cursor: pointer;
+
+}
+
+
+/* =====================================
+   HERO QUIENES SOMOS
+===================================== */
+
+.hero-nosotros {
+
+    background: linear-gradient(
+        120deg,
+        #083A38,
+        #0B4A44
+    );
+
+    color: white;
+
+    text-align: center;
+
+    padding: 110px 8%;
+
+}
+
+
+.hero-contenido {
+
+    max-width: 900px;
+
+    margin: auto;
+
+}
+
+
+.subtitulo {
+
+    color: var(--verde);
+
+    font-size: 12px;
+
+    font-weight: 700;
+
+    letter-spacing: 3px;
+
+}
+
+
+.hero-nosotros h1 {
+
+    font-family: 'Gliker', sans-serif;
+
+    font-size: 65px;
+
+    margin: 25px 0;
+
+}
+
+
+.hero-nosotros h1 span {
+
+    font-family: 'Gliker', sans-serif;
+
+    color: var(--verde);
+
+}
+
+
+.hero-nosotros p {
+
+    font-size: 20px;
+
+    line-height: 1.8;
+
+    color: #e5efed;
+
+}
+
+
+/* =====================================
+   TITULOS DE SECCIONES
+===================================== */
+
+.titulo-seccion {
+
+    text-align: center;
+
+    max-width: 800px;
+
+    margin: 0 auto 55px;
+
+}
+
+
+.titulo-seccion span {
+
+    color: var(--turquesa);
+
+    font-size: 12px;
+
+    font-weight: 800;
+
+    letter-spacing: 3px;
+
+}
+
+
+.titulo-seccion h2 {
+
+    font-family: 'Gliker', sans-serif;
+
+    font-size: 45px;
+
+    color: var(--verde-oscuro);
+
+    margin: 15px 0;
+
+}
+
+
+.titulo-seccion p {
+
+    font-size: 18px;
+
+    line-height: 1.8;
+
+    color: #555;
+
+}
+
+
+/* =====================================
+   MISIÓN Y VISIÓN
+===================================== */
+
+.mision-vision {
+
+    padding: 100px 8%;
+
+    background: var(--fondo);
+
+}
+
+
+.contenedor-mision-vision {
+
+    display: grid;
+
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+
+    gap: 35px;
+
+    max-width: 1250px;
+
+    margin: auto;
+
+    align-items: stretch;
+
+}
+
+
+/* TARJETAS */
+
+.tarjeta {
+
+    background: white;
+
+    padding: 50px 45px;
+
+    border-radius: 20px;
+
+    box-shadow: 0 15px 40px rgba(0,0,0,0.07);
+
+    border-top: 6px solid var(--verde);
+
+    transition: transform 0.3s ease,
+                box-shadow 0.3s ease;
+
+}
+
+
+.tarjeta:hover {
+
+    transform: translateY(-8px);
+
+    box-shadow: 0 20px 45px rgba(0,0,0,0.12);
+
+}
+
+
+.vision {
+
+    border-top: 6px solid var(--turquesa);
+
+}
+
+
+.numero {
+
+    font-family: 'Gliker', sans-serif;
+
+    font-size: 50px;
+
+    color: var(--verde);
+
+    opacity: 0.5;
+
+    margin-bottom: 20px;
+
+}
+
+
+.vision .numero {
+
+    color: var(--turquesa);
+
+}
+
+
+.tarjeta h3 {
+
+    font-family: 'Gliker', sans-serif;
+
+    font-size: 35px;
+
+    color: var(--verde-oscuro);
+
+    margin-bottom: 25px;
+
+}
+
+
+.tarjeta p {
+
+    font-size: 17px;
+
+    line-height: 1.9;
+
+    color: #444;
+
+    margin-bottom: 18px;
+
+    text-align: left;
+
+}
+
+
+/* =====================================
+   EQUIPO DIRECTIVO
+===================================== */
+
+.equipo {
+
+    padding: 100px 8%;
+
+    background: white;
+
+}
+
+
+/* CONTENEDOR DE CADA DIRECTIVA */
+
+.perfil-directivo {
+
+    display: grid;
+
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1.2fr);
+
+    align-items: stretch;
+
+    max-width: 1250px;
+
+    margin: 0 auto 60px;
+
+    background: #F5F9F7;
+
+    border-radius: 25px;
+
+    overflow: hidden;
+
+    box-shadow: 0 15px 40px rgba(0,0,0,0.08);
+
+}
+
+
+/* FOTOGRAFÍA */
+
+.foto-directivo {
+
+    width: 100%;
+
+    min-height: 480px;
+
+    overflow: hidden;
+
+    background: var(--verde-oscuro);
+
+}
+
+
+.foto-directivo img {
+
+    width: 100%;
+
+    height: 100%;
+
+    display: block;
+
+    object-fit: cover;
+
+    object-position: center top;
+
+    transition: transform 0.6s ease;
+
+}
+
+
+.perfil-directivo:hover .foto-directivo img {
+
+    transform: scale(1.04);
+
+}
+
+
+/* INFORMACIÓN */
+
+.informacion-directivo {
+
+    padding: 60px;
+
+    display: flex;
+
+    flex-direction: column;
+
+    justify-content: center;
+
+}
+
+
+.cargo {
+
+    color: var(--turquesa);
+
+    font-size: 13px;
+
+    font-weight: 800;
+
+    letter-spacing: 3px;
+
+}
+
+
+.informacion-directivo h3 {
+
+    font-family: 'Gliker', sans-serif;
+
+    font-size: 38px;
+
+    color: var(--verde-oscuro);
+
+    margin: 20px 0;
+
+    line-height: 1.2;
+
+}
+
+
+.linea-verde {
+
+    width: 70px;
+
+    height: 5px;
+
+    background: var(--verde);
+
+    margin-bottom: 25px;
+
+    border-radius: 10px;
+
+}
+
+
+.informacion-directivo p {
+
+    font-size: 17px;
+
+    line-height: 1.9;
+
+    color: #444;
+
+    margin-bottom: 18px;
+
+}
+
+
+/* SEGUNDO PERFIL INVERTIDO */
+
+.perfil-invertido {
+
+    grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr);
+
+}
+
+
+.perfil-invertido .foto-directivo {
+
+    order: 2;
+
+}
+
+
+.perfil-invertido .informacion-directivo {
+
+    order: 1;
+
+}
+
+
+/* =====================================
+   CONTACTO
+===================================== */
+
+.contacto {
+
+    background: linear-gradient(
+        90deg,
+        #083A38,
+        #0B4A44
+    );
+
+    color: white;
+
+    text-align: center;
+
+    padding: 90px 8%;
+
+}
+
+
+.contenedor-contacto {
+
+    max-width: 900px;
+
+    margin: auto;
+
+}
+
+
+.contacto h2 {
+
+    font-family: 'Gliker', sans-serif;
+
+    font-size: 55px;
+
+    margin-bottom: 25px;
+
+}
+
+
+.contacto h2 span {
+
+    font-family: 'Gliker', sans-serif;
+
+    color: var(--verde);
+
+}
+
+
+.contacto p {
+
+    font-size: 20px;
+
+    margin-bottom: 35px;
+
+}
+
+
+.btn-whatsapp {
+
+    display: inline-block;
+
+    background: var(--verde);
+
+    color: black;
+
+    padding: 18px 40px;
+
+    text-decoration: none;
+
+    font-weight: 700;
+
+    transition: transform 0.3s ease;
+
+}
+
+
+.btn-whatsapp:hover {
+
+    transform: translateY(-5px);
+
+}
+
+
+/* =====================================
+   FOOTER
+===================================== */
+
+footer {
+
+    background: #042B2D;
+
+    color: white;
+
+    padding: 60px 8% 25px;
+
+}
+
+
+.footer-contenedor {
+
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+
+    flex-wrap: wrap;
+
+    gap: 30px;
+
+}
+
+
+.footer-logo {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 20px;
+
+}
+
+
+.footer-logo img {
+
+    height: 60px;
+
+    width: auto;
+
+}
+
+
+.footer-logo h3 {
+
+    font-size: 35px;
+
+}
+
+
+.footer-logo p {
+
+    color: #ddd;
+
+    margin-top: 5px;
+
+}
+
+
+/* REDES SOCIALES */
+
+.redes {
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    gap: 20px;
+
+    flex-wrap: wrap;
+
+}
+
+
+.redes a {
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    width: 65px;
+
+    height: 65px;
+
+    border-radius: 50%;
+
+    overflow: hidden;
+
+    background: transparent;
+
+    text-decoration: none;
+
+    transition: transform 0.3s ease;
+
+}
+
+
+.redes img {
+
+    width: 100%;
+
+    height: 100%;
+
+    object-fit: cover;
+
+    border-radius: 50%;
+
+    display: block;
+
+    mix-blend-mode: screen;
+
+}
+
+
+.redes a:hover {
+
+    transform: translateY(-6px) scale(1.08);
+
+}
+
+
+footer hr {
+
+    margin: 40px 0;
+
+    border: none;
+
+    border-top: 1px solid rgba(255,255,255,0.2);
+
+}
+
+
+.footer-bottom {
+
+    display: flex;
+
+    justify-content: space-between;
+
+    flex-wrap: wrap;
+
+    gap: 15px;
+
+    font-size: 14px;
+
+}
+
+
+/* =====================================
+   RESPONSIVE TABLETS
+===================================== */
+
+@media (max-width: 900px) {
+
+    header {
+
+        justify-content: space-between;
+
+    }
+
+
+    .menu-toggle {
+
+        display: block;
+
+        margin-left: auto;
+
+    }
+
+
+    nav {
+
+        display: none;
+
+        position: absolute;
+
+        top: 100%;
+
+        left: 0;
+
+        width: 100%;
+
+        background: white;
+
+        padding: 25px;
+
+        box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+
+    }
+
+
+    nav.active {
+
+        display: block;
+
+    }
+
+
+    nav ul {
+
+        flex-direction: column;
+
+        gap: 25px;
+
+    }
+
+
+    .btn-header {
+
+        display: none;
+
+    }
+
+
+    .hero-nosotros h1 {
+
+        font-size: 45px;
+
+    }
+
+
+    .contenedor-mision-vision {
+
+        grid-template-columns: 1fr;
+
+    }
+
+
+    .perfil-directivo,
+    .perfil-invertido {
+
+        grid-template-columns: 1fr;
+
+    }
+
+
+    .foto-directivo {
+
+        min-height: 0;
+
+        height: 450px;
+
+    }
+
+
+    .perfil-invertido .foto-directivo {
+
+        order: 1;
+
+    }
+
+
+    .perfil-invertido .informacion-directivo {
+
+        order: 2;
+
+    }
+
+
+    .informacion-directivo {
+
+        padding: 40px;
+
+    }
+
+
+    .footer-contenedor {
+
+        flex-direction: column;
+
+        text-align: center;
+
+    }
+
+
+    .footer-bottom {
+
+        flex-direction: column;
+
+        align-items: center;
+
+        text-align: center;
+
+    }
+
+}
+
+
+/* =====================================
+   RESPONSIVE CELULARES
+===================================== */
+
+@media (max-width: 480px) {
+
+    header {
+
+        padding: 15px 5%;
+
+    }
+
+
+    .logo img {
+
+        height: 38px;
+
+    }
+
+
+    .logo h2 {
+
+        font-size: 16px;
+
+    }
+
+
+    .hero-nosotros {
+
+        padding: 80px 6%;
+
+    }
+
+
+    .hero-nosotros h1 {
+
+        font-size: 35px;
+
+    }
+
+
+    .hero-nosotros p {
+
+        font-size: 16px;
+
+    }
+
+
+    .subtitulo {
+
+        font-size: 10px;
+
+        letter-spacing: 2px;
+
+    }
+
+
+    .mision-vision {
+
+        padding: 65px 6%;
+
+    }
+
+
+    .titulo-seccion h2 {
+
+        font-size: 32px;
+
+    }
+
+
+    .titulo-seccion p {
+
+        font-size: 16px;
+
+    }
+
+
+    .tarjeta {
+
+        padding: 35px 25px;
+
+    }
+
+
+    .tarjeta h3 {
+
+        font-size: 30px;
+
+    }
+
+
+    .tarjeta p {
+
+        font-size: 16px;
+
+    }
+
+
+    .equipo {
+
+        padding: 65px 6%;
+
+    }
+
+
+    .foto-directivo {
+
+        height: 380px;
+
+    }
+
+
+    .informacion-directivo {
+
+        padding: 30px 25px;
+
+    }
+
+
+    .informacion-directivo h3 {
+
+        font-size: 28px;
+
+    }
+
+
+    .informacion-directivo p {
+
+        font-size: 16px;
+
+    }
+
+
+    .contacto {
+
+        padding: 65px 6%;
+
+    }
+
+
+    .contacto h2 {
+
+        font-size: 35px;
+
+    }
+
+
+    .contacto p {
+
+        font-size: 17px;
+
+    }
+
+
+    footer {
+
+        padding: 50px 6% 25px;
+
+    }
+
+
+    .footer-logo {
+
+        flex-direction: column;
+
+        text-align: center;
+
+    }
+
+
+    .footer-logo h3 {
+
+        font-size: 28px;
+
+    }
+
+
+    .redes {
+
+        gap: 12px;
+
+    }
+
+
+    .redes a {
+
+        width: 48px;
+
+        height: 48px;
+
+    }
+
+}
