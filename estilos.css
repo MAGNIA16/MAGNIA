@@ -588,59 +588,52 @@ footer{
 
 /* REDES SOCIALES MAGNIA */
 
-.redes{
-
-    display:flex;
-
-    align-items:center;
-
-    justify-content:center;
-
-    gap:20px;
-
-    flex-wrap:wrap;
-
+.redes {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
 }
 
-/* CONTENEDOR DE CADA LOGO */
+/* ENLACES */
 
-.redes a{
+.redes a {
+    display: flex;
+    align-items: center;
+    justify-content: center;
 
-    display:flex;
+    width: 65px;
+    height: 65px;
 
-    align-items:center;
+    border-radius: 50%;
+    overflow: hidden;
 
-    justify-content:center;
+    background: transparent;
 
-    width:65px;
+    text-decoration: none;
 
-    height:65px;
-
-    border-radius:50%;
-
-    overflow:hidden;
-
-    text-decoration:none;
-
-    transition:transform 0.3s ease,
-               box-shadow 0.3s ease;
-
+    transition: transform 0.3s ease;
 }
 
-/* IMAGEN DE CADA RED SOCIAL */
+/* LOGOS */
 
-.redes img{
+.redes img {
+    width: 100%;
+    height: 100%;
 
-    width:100%;
+    object-fit: cover;
+    border-radius: 50%;
 
-    height:100%;
+    display: block;
 
-    object-fit:cover;
+    mix-blend-mode: screen;
+}
 
-    border-radius:50%;
+/* EFECTO HOVER */
 
-    display:block;
-
+.redes a:hover {
+    transform: translateY(-6px) scale(1.08);
 }
 
 /* EFECTO AL PASAR EL MOUSE */
