@@ -795,3 +795,158 @@ hr{
         flex-direction:column;
     }
 }
+
+/* =====================================
+   MAGNIA - AJUSTE DE ESPACIOS
+   PAGINA PRINCIPAL
+===================================== */
+
+/* SECCION QUIENES SOMOS */
+
+.nosotros {
+
+    padding-top: 50px;
+
+    padding-bottom: 50px;
+
+}
+
+/* TITULO QUIENES SOMOS */
+
+.nosotros h2 {
+
+    margin-bottom: 15px;
+
+}
+
+/* ESPACIO ENTRE PARRAFOS */
+
+.texto-nosotros p {
+
+    margin-bottom: 10px;
+
+}
+
+/* ELIMINAR ESPACIO EXTRA DEL ULTIMO PARRAFO */
+
+.texto-nosotros p:last-child {
+
+    margin-bottom: 0;
+
+}
+
+/* SECCION CONTACTO */
+
+.contacto {
+
+    padding-top: 60px;
+
+    padding-bottom: 60px;
+
+}
+
+/* TITULO CONTACTO */
+
+.contacto h2 {
+
+    margin-bottom: 15px;
+
+}
+
+/* TEXTO CONTACTO */
+
+.contacto p {
+
+    margin-bottom: 25px;
+
+}
+
+
+/* =====================================
+   RESPONSIVE TABLETS
+===================================== */
+
+@media (max-width: 900px) {
+
+    .nosotros {
+
+        padding: 45px 6%;
+
+    }
+
+    .contacto {
+
+        padding: 50px 6%;
+
+    }
+
+    .contenedor-nosotros {
+
+        gap: 30px;
+
+    }
+
+}
+
+
+/* =====================================
+   RESPONSIVE CELULARES
+===================================== */
+
+@media (max-width: 600px) {
+
+    .nosotros {
+
+        padding: 35px 6%;
+
+    }
+
+    .nosotros h2 {
+
+        font-size: 32px;
+
+        margin-bottom: 15px;
+
+    }
+
+    .texto-nosotros p {
+
+        font-size: 16px;
+
+        line-height: 1.7;
+
+        margin-bottom: 12px;
+
+    }
+
+    .contenedor-nosotros {
+
+        gap: 25px;
+
+    }
+
+    .imagen-nosotros {
+
+        margin-top: 0;
+
+    }
+
+    .contacto {
+
+        padding: 45px 6%;
+
+    }
+
+    .contacto h2 {
+
+        font-size: 36px;
+
+    }
+
+    .contacto p {
+
+        font-size: 17px;
+
+    }
+
+}

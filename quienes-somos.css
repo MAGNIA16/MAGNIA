@@ -3292,3 +3292,606 @@ footer hr {
 
     }
 }
+
+/* =====================================
+   MAGNIA - AJUSTE DE ESPACIOS
+   ENTRE SECCIONES
+===================================== */
+
+/* SECCION CONOCE MAGNIA */
+
+.hero-nosotros {
+
+    padding: 65px 8%;
+
+}
+
+/* SECCION MISION Y VISION */
+
+.mision-vision {
+
+    padding: 55px 8% 65px;
+
+}
+
+/* TITULOS DE SECCIONES */
+
+.titulo-seccion {
+
+    margin-bottom: 35px;
+
+}
+
+/* SECCION POR QUE ELEGIRNOS */
+
+.porque-elegirnos {
+
+    padding: 55px 8%;
+
+}
+
+/* SECCION VALORES CORPORATIVOS */
+
+.valores-corporativos {
+
+    padding: 50px 5% 65px;
+
+}
+
+/* SECCION EQUIPO DIRECTIVO */
+
+.equipo {
+
+    padding: 65px 8%;
+
+}
+
+/* SECCION CONTACTO */
+
+.contacto {
+
+    padding: 65px 8%;
+
+}
+
+
+/* =====================================
+   AJUSTES PARA CELULARES
+===================================== */
+
+@media (max-width: 650px) {
+
+    .hero-nosotros {
+
+        padding: 55px 6%;
+
+    }
+
+    .mision-vision {
+
+        padding: 45px 6% 55px;
+
+    }
+
+    .titulo-seccion {
+
+        margin-bottom: 28px;
+
+    }
+
+    .porque-elegirnos {
+
+        padding: 45px 6%;
+
+    }
+
+    .valores-corporativos {
+
+        padding: 45px 6% 55px;
+
+    }
+
+    .equipo {
+
+        padding: 50px 6%;
+
+    }
+
+    .contacto {
+
+        padding: 55px 6%;
+
+    }
+
+}
+
+/* =====================================
+   AJUSTE DE ESPACIO ENTRE VALORES
+   Y EQUIPO DIRECTIVO
+===================================== */
+
+/* REDUCIR ESPACIO DEBAJO DE LOS VALORES */
+
+.valores-corporativos {
+
+    padding-bottom: 25px;
+
+}
+
+/* REDUCIR ESPACIO ENCIMA DEL EQUIPO */
+
+.equipo {
+
+    padding-top: 35px;
+
+}
+
+/* AJUSTE PARA CELULARES */
+
+@media (max-width: 650px) {
+
+    .valores-corporativos {
+
+        padding-bottom: 20px;
+
+    }
+
+    .equipo {
+
+        padding-top: 30px;
+
+    }
+
+}
+
+/* =====================================
+   AJUSTE ENTRE MISION, VISION
+   Y POR QUE ELEGIRNOS
+===================================== */
+
+/* REDUCIR ESPACIO DEBAJO DE LAS TARJETAS */
+
+.mision-vision {
+
+    padding-bottom: 25px;
+
+}
+
+/* REDUCIR ESPACIO SUPERIOR DE POR QUE ELEGIRNOS */
+
+.porque-elegirnos {
+
+    padding-top: 35px;
+
+}
+
+
+/* =====================================
+   AJUSTE RESPONSIVE CELULARES
+===================================== */
+
+@media (max-width: 650px) {
+
+    .mision-vision {
+
+        padding-bottom: 20px;
+
+    }
+
+    .porque-elegirnos {
+
+        padding-top: 30px;
+
+    }
+
+}
+
+/* =====================================
+   MAGNIA - HERO QUIENES SOMOS
+   IMAGEN CON DEGRADADO A LA DERECHA
+===================================== */
+
+.hero-nosotros {
+
+    width: 100%;
+
+    min-height: 550px;
+
+    position: relative;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: flex-end;
+
+    background-image: url("img/quienessomosprincipal.jpg");
+
+    background-size: cover;
+
+    background-position: center;
+
+    background-repeat: no-repeat;
+
+    padding: 80px 8%;
+
+    overflow: hidden;
+
+}
+
+
+/* DEGRADADO DE DERECHA A IZQUIERDA */
+
+.overlay-nosotros {
+
+    position: absolute;
+
+    inset: 0;
+
+    background: linear-gradient(
+
+        270deg,
+
+        rgba(8,58,56,0.96) 0%,
+
+        rgba(8,58,56,0.90) 25%,
+
+        rgba(8,58,56,0.65) 40%,
+
+        rgba(8,58,56,0.15) 50%,
+
+        rgba(8,58,56,0) 60%
+
+    );
+
+    z-index: 1;
+
+    pointer-events: none;
+
+}
+
+
+/* TEXTO DEL HERO */
+
+.hero-nosotros .hero-contenido {
+
+    position: relative;
+
+    z-index: 2;
+
+    width: 100%;
+
+    max-width: 560px;
+
+    margin: 0;
+
+    text-align: right;
+
+    color: white;
+
+}
+
+
+/* SUBTITULO */
+
+.hero-nosotros .subtitulo {
+
+    display: block;
+
+    color: #9CCB3B;
+
+    font-size: 12px;
+
+    font-weight: 700;
+
+    letter-spacing: 3px;
+
+    margin-bottom: 25px;
+
+}
+
+
+/* TITULO PRINCIPAL */
+
+.hero-nosotros h1 {
+
+    font-family: 'Gliker', sans-serif;
+
+    font-size: clamp(40px, 5vw, 65px);
+
+    line-height: 1.05;
+
+    margin: 0 0 25px;
+
+    color: white;
+
+}
+
+
+/* PALABRA MAGNIA */
+
+.hero-nosotros h1 span {
+
+    font-family: 'Gliker', sans-serif;
+
+    color: #9CCB3B;
+
+}
+
+
+/* DESCRIPCION */
+
+.hero-nosotros p {
+
+    font-size: 18px;
+
+    line-height: 1.7;
+
+    color: white;
+
+    max-width: 550px;
+
+    margin: 0 0 0 auto;
+
+}
+
+
+/* =====================================
+   RESPONSIVE TABLETS
+===================================== */
+
+@media (max-width: 900px) {
+
+    .hero-nosotros {
+
+        min-height: 480px;
+
+        padding: 65px 6%;
+
+        background-position: 42% center;
+
+    }
+
+    .overlay-nosotros {
+
+        background: linear-gradient(
+
+            270deg,
+
+            rgba(8,58,56,0.96) 0%,
+
+            rgba(8,58,56,0.88) 35%,
+
+            rgba(8,58,56,0.45) 65%,
+
+            rgba(8,58,56,0.10) 100%
+
+        );
+
+    }
+
+    .hero-nosotros .hero-contenido {
+
+        max-width: 480px;
+
+    }
+
+    .hero-nosotros h1 {
+
+        font-size: 45px;
+
+    }
+
+}
+
+
+/* =====================================
+   RESPONSIVE CELULARES
+===================================== */
+
+@media (max-width: 600px) {
+
+    .hero-nosotros {
+
+        min-height: 450px;
+
+        padding: 70px 6%;
+
+        background-position: 40% center;
+
+        justify-content: center;
+
+    }
+
+    /* DEGRADADO ADAPTADO AL CELULAR */
+
+    .overlay-nosotros {
+
+        background: linear-gradient(
+
+            180deg,
+
+            rgba(8,58,56,0.45) 0%,
+
+            rgba(8,58,56,0.70) 40%,
+
+            rgba(8,58,56,0.95) 100%
+
+        );
+
+    }
+
+    /* TEXTO CENTRADO EN CELULAR */
+
+    .hero-nosotros .hero-contenido {
+
+        width: 100%;
+
+        max-width: 100%;
+
+        text-align: center;
+
+    }
+
+    .hero-nosotros .subtitulo {
+
+        font-size: 10px;
+
+        letter-spacing: 2px;
+
+        margin-bottom: 20px;
+
+    }
+
+    .hero-nosotros h1 {
+
+        font-size: clamp(32px, 8vw, 42px);
+
+        line-height: 1.1;
+
+    }
+
+    .hero-nosotros p {
+
+        font-size: 16px;
+
+        line-height: 1.6;
+
+        margin: 0 auto;
+
+    }
+
+}
+
+/* =====================================
+   MAGNIA - AJUSTE FINAL
+   TARJETAS MISION Y VISION
+===================================== */
+
+/* CONTENEDOR DE LAS DOS TARJETAS */
+
+.contenedor-mision-vision {
+
+    display: grid;
+
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+
+    align-items: stretch;
+
+    gap: 35px;
+
+}
+
+/* TARJETAS DEL MISMO TAMAÑO */
+
+.contenedor-mision-vision .tarjeta {
+
+    height: 100%;
+
+    padding: 35px 45px 25px;
+
+    box-sizing: border-box;
+
+}
+
+/* REDUCIR ESPACIOS INTERNOS */
+
+.contenedor-mision-vision .numero {
+
+    margin-bottom: 12px;
+
+}
+
+.contenedor-mision-vision .tarjeta h3 {
+
+    margin-bottom: 18px;
+
+}
+
+/* AJUSTAR LOS PARRAFOS */
+
+.contenedor-mision-vision .tarjeta p {
+
+    margin-bottom: 12px;
+
+    line-height: 1.75;
+
+    text-align: justify;
+
+    hyphens: auto;
+
+}
+
+/* ELIMINAR ESPACIO DEL ULTIMO PARRAFO */
+
+.contenedor-mision-vision .tarjeta p:last-child {
+
+    margin-bottom: 0;
+
+}
+
+
+/* =====================================
+   RESPONSIVE TABLETS Y CELULARES
+===================================== */
+
+@media (max-width: 900px) {
+
+    .contenedor-mision-vision {
+
+        grid-template-columns: 1fr;
+
+        gap: 25px;
+
+    }
+
+    .contenedor-mision-vision .tarjeta {
+
+        height: auto;
+
+        padding: 30px 28px 25px;
+
+    }
+
+    .contenedor-mision-vision .tarjeta p {
+
+        font-size: 16px;
+
+        line-height: 1.7;
+
+    }
+
+}
+
+
+/* CELULARES PEQUEÑOS */
+
+@media (max-width: 480px) {
+
+    .contenedor-mision-vision {
+
+        gap: 20px;
+
+    }
+
+    .contenedor-mision-vision .tarjeta {
+
+        padding: 25px 22px 22px;
+
+    }
+
+    .contenedor-mision-vision .tarjeta h3 {
+
+        font-size: 28px;
+
+    }
+
+    .contenedor-mision-vision .tarjeta p {
+
+        font-size: 15px;
+
+        line-height: 1.65;
+
+    }
+
+}
