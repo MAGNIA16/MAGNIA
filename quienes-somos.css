@@ -1,75 +1,52 @@
 /* =====================================
-   MAGNIA - QUIENES SOMOS
+   MAGNIA SOLUCIONES EMPRESARIALES
+   QUIENES SOMOS - CSS COMPLETO
 ===================================== */
 
 
-/* TIPOGRAFÍA */
+/* =====================================
+   TIPOGRAFIA
+===================================== */
 
 @font-face {
-
     font-family: 'Gliker';
-
     src: url('./fonts/Gliker-Bold.ttf') format('truetype');
-
     font-weight: normal;
-
     font-style: normal;
-
 }
 
 
-/* CONFIGURACIÓN GENERAL */
+/* =====================================
+   CONFIGURACION GENERAL
+===================================== */
 
 * {
-
     margin: 0;
-
     padding: 0;
-
     box-sizing: border-box;
-
     font-family: Arial, sans-serif;
-
 }
-
 
 :root {
-
     --verde: #9CCB3B;
-
     --verde-oscuro: #0D3B39;
-
     --turquesa: #176E74;
-
     --blanco: #ffffff;
-
     --fondo: #F5F9F7;
-
 }
-
 
 html {
-
     scroll-behavior: smooth;
-
 }
-
 
 body {
-
     background: var(--blanco);
-
     overflow-x: hidden;
-
 }
 
-
 img {
-
     max-width: 100%;
-
     height: auto;
-
 }
 
 
@@ -78,126 +55,70 @@ img {
 ===================================== */
 
 header {
-
     width: 100%;
-
     min-height: 90px;
-
     display: flex;
-
     align-items: center;
-
     padding: 15px 5%;
-
     background: white;
-
     position: relative;
-
     z-index: 1000;
-
 }
-
 
 .logo {
-
     display: flex;
-
     align-items: center;
-
     gap: 15px;
-
 }
-
 
 .logo img {
-
     height: 48px;
-
     width: auto;
-
 }
-
 
 .logo h2 {
-
     font-family: 'Gliker', sans-serif;
-
     font-size: 20px;
-
     color: #0f2230;
-
 }
-
 
 nav {
-
     margin-left: auto;
-
 }
-
 
 nav ul {
-
     display: flex;
-
     align-items: center;
-
     list-style: none;
-
     gap: 25px;
-
 }
-
 
 nav a {
-
     text-decoration: none;
-
     color: #222;
-
     font-weight: 700;
-
     font-size: 15px;
-
     transition: color 0.3s;
-
 }
-
 
 nav a:hover {
-
     color: var(--turquesa);
-
 }
-
 
 .btn-header {
-
     background: var(--turquesa);
-
     color: white;
-
     padding: 12px 25px;
-
     text-decoration: none;
-
     border-radius: 8px;
-
     margin-left: 25px;
-
     white-space: nowrap;
-
 }
 
-
 .menu-toggle {
-
     display: none;
-
     font-size: 35px;
-
     cursor: pointer;
-
 }
 
 
@@ -206,72 +127,79 @@ nav a:hover {
 ===================================== */
 
 .hero-nosotros {
+    width: 100%;
+    min-height: 550px;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+
+    background-color: #083A38;
+    background-image: url("img/quienessomosprincipal.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    padding: 80px 8%;
+    overflow: hidden;
+    color: white;
+}
+
+.overlay-nosotros {
+    position: absolute;
+    inset: 0;
 
     background: linear-gradient(
-        120deg,
-        #083A38,
-        #0B4A44
+        270deg,
+        rgba(8,58,56,0.96) 0%,
+        rgba(8,58,56,0.90) 25%,
+        rgba(8,58,56,0.65) 40%,
+        rgba(8,58,56,0.15) 50%,
+        rgba(8,58,56,0) 60%
     );
 
+    z-index: 1;
+    pointer-events: none;
+}
+
+.hero-nosotros .hero-contenido {
+    position: relative;
+    z-index: 2;
+    width: 100%;
+    max-width: 560px;
+    margin: 0;
+    text-align: right;
     color: white;
-
-    text-align: center;
-
-    padding: 110px 8%;
-
 }
 
-
-.hero-contenido {
-
-    max-width: 900px;
-
-    margin: auto;
-
-}
-
-
-.subtitulo {
-
+.hero-nosotros .subtitulo {
+    display: block;
     color: var(--verde);
-
     font-size: 12px;
-
     font-weight: 700;
-
     letter-spacing: 3px;
-
+    margin-bottom: 25px;
 }
-
 
 .hero-nosotros h1 {
-
     font-family: 'Gliker', sans-serif;
-
-    font-size: 65px;
-
-    margin: 25px 0;
-
+    font-size: clamp(40px, 5vw, 65px);
+    line-height: 1.05;
+    margin: 0 0 25px;
+    color: white;
 }
-
 
 .hero-nosotros h1 span {
-
     font-family: 'Gliker', sans-serif;
-
     color: var(--verde);
-
 }
 
-
 .hero-nosotros p {
-
-    font-size: 20px;
-
-    line-height: 1.8;
-
-    color: #e5efed;
-
+    font-size: 18px;
+    line-height: 1.7;
+    color: white;
+    max-width: 550px;
+    margin: 0 0 0 auto;
 }
 
 
@@ -280,165 +208,364 @@ nav a:hover {
 ===================================== */
 
 .titulo-seccion {
-
     text-align: center;
-
     max-width: 800px;
-
-    margin: 0 auto 55px;
-
+    margin: 0 auto 35px;
 }
-
 
 .titulo-seccion span {
-
     color: var(--turquesa);
-
     font-size: 12px;
-
     font-weight: 800;
-
     letter-spacing: 3px;
-
 }
-
 
 .titulo-seccion h2 {
-
     font-family: 'Gliker', sans-serif;
-
     font-size: 45px;
-
     color: var(--verde-oscuro);
-
     margin: 15px 0;
-
 }
 
-
 .titulo-seccion p {
-
     font-size: 18px;
-
     line-height: 1.8;
-
     color: #555;
-
 }
 
 
 /* =====================================
-   MISIÓN Y VISIÓN
+   MISION Y VISION
 ===================================== */
 
 .mision-vision {
-
-    padding: 100px 8%;
-
+    padding: 55px 8% 25px;
     background: var(--fondo);
-
 }
-
 
 .contenedor-mision-vision {
-
     display: grid;
-
     grid-template-columns: repeat(2, minmax(0, 1fr));
-
-    gap: 35px;
-
-    max-width: 1250px;
-
-    margin: auto;
-
     align-items: stretch;
-
+    gap: 35px;
+    max-width: 1250px;
+    margin: auto;
 }
-
-
-/* TARJETAS */
 
 .tarjeta {
-
     background: white;
-
-    padding: 50px 45px;
-
+    padding: 35px 45px 25px;
+    height: 100%;
     border-radius: 20px;
-
     box-shadow: 0 15px 40px rgba(0,0,0,0.07);
-
     border-top: 6px solid var(--verde);
 
-    transition: transform 0.3s ease,
-                box-shadow 0.3s ease;
-
+    transition:
+        transform 0.3s ease,
+        box-shadow 0.3s ease;
 }
-
 
 .tarjeta:hover {
-
     transform: translateY(-8px);
-
     box-shadow: 0 20px 45px rgba(0,0,0,0.12);
-
 }
-
 
 .vision {
-
     border-top: 6px solid var(--turquesa);
-
 }
-
 
 .numero {
-
     font-family: 'Gliker', sans-serif;
-
     font-size: 50px;
-
     color: var(--verde);
-
     opacity: 0.5;
-
-    margin-bottom: 20px;
-
+    margin-bottom: 12px;
 }
-
 
 .vision .numero {
-
     color: var(--turquesa);
-
 }
-
 
 .tarjeta h3 {
-
     font-family: 'Gliker', sans-serif;
-
     font-size: 35px;
-
     color: var(--verde-oscuro);
+    margin-bottom: 18px;
+}
 
+.tarjeta p {
+    font-size: 17px;
+    line-height: 1.75;
+    color: #444;
+    margin-bottom: 12px;
+    text-align: justify;
+    text-justify: inter-word;
+    hyphens: auto;
+}
+
+.tarjeta p:last-child {
+    margin-bottom: 0;
+}
+
+
+/* =====================================
+   POR QUE ELEGIRNOS
+===================================== */
+
+.porque-elegirnos {
+    background: linear-gradient(
+        120deg,
+        #083A38,
+        #0B4A44
+    );
+
+    color: white;
+    padding: 55px 8%;
+}
+
+.contenedor-elegirnos {
+    max-width: 1050px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+.etiqueta-elegirnos {
+    display: block;
+    color: var(--verde);
+    font-size: 13px;
+    font-weight: 800;
+    letter-spacing: 3px;
+    margin-bottom: 15px;
+}
+
+.porque-elegirnos h2 {
+    font-family: 'Gliker', sans-serif;
+    font-size: 45px;
     margin-bottom: 25px;
+}
+
+.porque-elegirnos h2 span {
+    font-family: 'Gliker', sans-serif;
+    color: var(--verde);
+}
+
+.porque-elegirnos p {
+    font-size: 18px;
+    line-height: 1.8;
+    text-align: justify;
+    text-justify: inter-word;
+    hyphens: auto;
+    color: white;
+}
+
+
+/* =====================================
+   VALORES CORPORATIVOS
+===================================== */
+
+.valores-corporativos {
+    background: var(--fondo);
+    padding: 50px 5% 25px;
+}
+
+.valores-corporativos .titulo-seccion {
+    margin-bottom: 35px;
+}
+
+.contenedor-valores {
+    display: grid;
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    gap: 18px;
+    width: 100%;
+    max-width: 1150px;
+    margin: 0 auto;
+    align-items: center;
+}
+
+
+/* =====================================
+   TARJETAS INTERACTIVAS
+===================================== */
+
+.tarjeta-valor {
+    position: relative;
+    width: 100%;
+    height: 230px;
+    padding: 0;
+    border: none;
+    border-radius: 18px;
+    background: transparent;
+    cursor: pointer;
+    font: inherit;
+
+    perspective: 1000px;
+    -webkit-perspective: 1000px;
+
+    touch-action: manipulation;
+    -webkit-tap-highlight-color: transparent;
+}
+
+
+/* CONTENEDOR GIRATORIO */
+
+.valor-interior {
+    position: relative;
+    display: block;
+    width: 100%;
+    height: 100%;
+    border-radius: 18px;
+
+    transform-style: preserve-3d;
+    -webkit-transform-style: preserve-3d;
+
+    transition: transform 0.7s ease;
+    -webkit-transition: -webkit-transform 0.7s ease;
+}
+
+
+/* GIRO CON MOUSE */
+
+@media (hover: hover) {
+
+    .tarjeta-valor:hover .valor-interior {
+        transform: rotateY(180deg);
+        -webkit-transform: rotateY(180deg);
+    }
 
 }
 
 
-.tarjeta p {
+/* GIRO AL TOCAR O HACER CLIC */
 
-    font-size: 17px;
+.tarjeta-valor.girada .valor-interior {
+    transform: rotateY(180deg);
+    -webkit-transform: rotateY(180deg);
+}
 
-    line-height: 1.9;
 
-    color: #444;
+/* =====================================
+   CARAS DE LAS TARJETAS
+===================================== */
 
-    margin-bottom: 18px;
+.valor-frente,
+.valor-atras {
+    position: absolute;
+    inset: 0;
 
-    text-align: left;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+    width: 100%;
+    height: 100%;
+    padding: 20px;
+
+    border-radius: 18px;
+    overflow: hidden;
+
+    backface-visibility: hidden;
+    -webkit-backface-visibility: hidden;
+
+    box-shadow: 0 10px 25px rgba(0,0,0,0.10);
+}
+
+
+/* =====================================
+   CARA FRONTAL
+===================================== */
+
+.valor-frente {
+    background: white;
+    border: 2px solid rgba(23,110,116,0.15);
+
+    transform: rotateY(0deg);
+    -webkit-transform: rotateY(0deg);
+}
+
+.valor-frente img {
+    position: static;
+    display: block;
+
+    width: 95px;
+    height: 95px;
+    max-width: 100%;
+
+    object-fit: contain;
+    border-radius: 16px;
+    margin-bottom: 20px;
+}
+
+.valor-frente::after {
+    content: none;
+}
+
+.nombre-valor {
+    position: static;
+    display: block;
+
+    font-family: 'Gliker', sans-serif;
+    font-size: 21px;
+    color: #083A38;
+    text-align: center;
+}
+
+
+/* =====================================
+   CARA POSTERIOR
+===================================== */
+
+.valor-atras {
+    background: linear-gradient(
+        145deg,
+        #083A38,
+        #176E74
+    );
+
+    color: white;
+    text-align: center;
+
+    transform: rotateY(180deg);
+    -webkit-transform: rotateY(180deg);
+}
+
+.titulo-valor {
+    font-family: 'Gliker', sans-serif;
+    font-size: 22px;
+    color: var(--verde);
+    margin-bottom: 15px;
+}
+
+.descripcion-valor {
+    font-size: 14px;
+    line-height: 1.6;
+    color: white;
+    text-align: center;
+}
+
+
+/* =====================================
+   ACCESIBILIDAD
+===================================== */
+
+.tarjeta-valor:focus-visible {
+    outline: 3px solid var(--verde);
+    outline-offset: 5px;
+}
+
+.indicacion-valores {
+    text-align: center;
+    margin-top: 25px;
+    font-size: 14px;
+    color: #526768;
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+    .valor-interior {
+        transition: none;
+        -webkit-transition: none;
+    }
 
 }
 
@@ -448,169 +575,107 @@ nav a:hover {
 ===================================== */
 
 .equipo {
-
-    padding: 100px 8%;
-
+    padding: 35px 8% 65px;
     background: white;
-
 }
 
-
-/* CONTENEDOR DE CADA DIRECTIVA */
-
 .perfil-directivo {
-
     display: grid;
-
     grid-template-columns: minmax(0, 1fr) minmax(0, 1.2fr);
-
     align-items: stretch;
 
     max-width: 1250px;
-
     margin: 0 auto 60px;
 
-    background: #F5F9F7;
-
+    background: var(--fondo);
     border-radius: 25px;
-
     overflow: hidden;
 
     box-shadow: 0 15px 40px rgba(0,0,0,0.08);
-
 }
 
 
-/* FOTOGRAFÍA */
+/* FOTOGRAFIAS */
 
 .foto-directivo {
-
     width: 100%;
-
     min-height: 480px;
-
     overflow: hidden;
-
     background: var(--verde-oscuro);
-
 }
 
-
 .foto-directivo img {
-
     width: 100%;
-
     height: 100%;
-
     display: block;
 
     object-fit: cover;
-
     object-position: center top;
 
     transition: transform 0.6s ease;
-
 }
-
 
 .perfil-directivo:hover .foto-directivo img {
-
     transform: scale(1.04);
-
 }
 
 
-/* INFORMACIÓN */
+/* INFORMACION */
 
 .informacion-directivo {
-
     padding: 60px;
-
     display: flex;
-
     flex-direction: column;
-
     justify-content: center;
-
 }
-
 
 .cargo {
-
     color: var(--turquesa);
-
     font-size: 13px;
-
     font-weight: 800;
-
     letter-spacing: 3px;
-
 }
-
 
 .informacion-directivo h3 {
-
     font-family: 'Gliker', sans-serif;
-
     font-size: 38px;
-
     color: var(--verde-oscuro);
-
     margin: 20px 0;
-
     line-height: 1.2;
-
 }
-
 
 .linea-verde {
-
     width: 70px;
-
     height: 5px;
-
     background: var(--verde);
-
     margin-bottom: 25px;
-
     border-radius: 10px;
-
 }
 
-
 .informacion-directivo p {
-
     font-size: 17px;
-
     line-height: 1.9;
-
     color: #444;
-
     margin-bottom: 18px;
 
+    text-align: justify;
+    text-justify: inter-word;
+    hyphens: auto;
 }
 
 
 /* SEGUNDO PERFIL INVERTIDO */
 
 .perfil-invertido {
-
     grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr);
-
 }
-
 
 .perfil-invertido .foto-directivo {
-
     order: 2;
-
 }
 
-
 .perfil-invertido .informacion-directivo {
-
     order: 1;
-
 }
 
 
@@ -619,7 +684,6 @@ nav a:hover {
 ===================================== */
 
 .contacto {
-
     background: linear-gradient(
         90deg,
         #083A38,
@@ -627,75 +691,45 @@ nav a:hover {
     );
 
     color: white;
-
     text-align: center;
-
-    padding: 90px 8%;
-
+    padding: 65px 8%;
 }
-
 
 .contenedor-contacto {
-
     max-width: 900px;
-
     margin: auto;
-
 }
-
 
 .contacto h2 {
-
     font-family: 'Gliker', sans-serif;
-
     font-size: 55px;
-
     margin-bottom: 25px;
-
 }
-
 
 .contacto h2 span {
-
     font-family: 'Gliker', sans-serif;
-
     color: var(--verde);
-
 }
-
 
 .contacto p {
-
     font-size: 20px;
-
     margin-bottom: 35px;
-
 }
 
-
 .btn-whatsapp {
-
     display: inline-block;
-
     background: var(--verde);
-
     color: black;
 
     padding: 18px 40px;
-
     text-decoration: none;
-
     font-weight: 700;
 
     transition: transform 0.3s ease;
-
 }
 
-
 .btn-whatsapp:hover {
-
     transform: translateY(-5px);
-
 }
 
 
@@ -704,2982 +738,224 @@ nav a:hover {
 ===================================== */
 
 footer {
-
     background: #042B2D;
-
     color: white;
-
     padding: 60px 8% 25px;
-
 }
-
 
 .footer-contenedor {
-
     display: flex;
-
     justify-content: space-between;
-
     align-items: center;
-
     flex-wrap: wrap;
-
     gap: 30px;
-
 }
-
 
 .footer-logo {
-
     display: flex;
-
     align-items: center;
-
     gap: 20px;
-
 }
-
 
 .footer-logo img {
-
     height: 60px;
-
     width: auto;
-
 }
-
 
 .footer-logo h3 {
-
     font-size: 35px;
-
+    font-family: 'Gliker', sans-serif;
 }
 
-
 .footer-logo p {
-
     color: #ddd;
-
     margin-top: 5px;
-
 }
 
 
 /* REDES SOCIALES */
 
 .redes {
-
     display: flex;
-
     align-items: center;
-
     justify-content: center;
-
     gap: 20px;
-
     flex-wrap: wrap;
-
 }
 
-
 .redes a {
-
     display: flex;
-
     align-items: center;
-
     justify-content: center;
 
     width: 65px;
-
     height: 65px;
 
     border-radius: 50%;
-
     overflow: hidden;
-
     background: transparent;
-
     text-decoration: none;
 
     transition: transform 0.3s ease;
-
 }
-
 
 .redes img {
-
     width: 100%;
-
     height: 100%;
-
     object-fit: cover;
-
     border-radius: 50%;
-
     display: block;
-
     mix-blend-mode: screen;
-
 }
-
 
 .redes a:hover {
-
     transform: translateY(-6px) scale(1.08);
-
 }
-
 
 footer hr {
-
     margin: 40px 0;
-
     border: none;
-
     border-top: 1px solid rgba(255,255,255,0.2);
-
 }
-
 
 .footer-bottom {
-
     display: flex;
-
     justify-content: space-between;
-
     flex-wrap: wrap;
-
     gap: 15px;
-
     font-size: 14px;
+}
+
+
+/* =====================================
+   RESPONSIVE TABLETS
+   HASTA 1100PX
+===================================== */
+
+@media (max-width: 1100px) {
+
+    .contenedor-valores {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        max-width: 750px;
+    }
+
+    .tarjeta-valor:nth-child(4) {
+        grid-column: 1 / 2;
+    }
 
 }
 
 
 /* =====================================
    RESPONSIVE TABLETS
+   HASTA 900PX
 ===================================== */
 
 @media (max-width: 900px) {
 
     header {
-
         justify-content: space-between;
-
     }
-
 
     .menu-toggle {
-
         display: block;
-
         margin-left: auto;
-
     }
-
 
     nav {
-
         display: none;
-
         position: absolute;
-
         top: 100%;
-
         left: 0;
-
         width: 100%;
-
         background: white;
-
         padding: 25px;
-
         box-shadow: 0 8px 20px rgba(0,0,0,0.1);
-
     }
-
 
     nav.active {
-
         display: block;
-
     }
-
 
     nav ul {
-
         flex-direction: column;
-
         gap: 25px;
-
     }
-
 
     .btn-header {
-
         display: none;
-
     }
-
-
-    .hero-nosotros h1 {
-
-        font-size: 45px;
-
-    }
-
-
-    .contenedor-mision-vision {
-
-        grid-template-columns: 1fr;
-
-    }
-
-
-    .perfil-directivo,
-    .perfil-invertido {
-
-        grid-template-columns: 1fr;
-
-    }
-
-
-    .foto-directivo {
-
-        min-height: 0;
-
-        height: 450px;
-
-    }
-
-
-    .perfil-invertido .foto-directivo {
-
-        order: 1;
-
-    }
-
-
-    .perfil-invertido .informacion-directivo {
-
-        order: 2;
-
-    }
-
-
-    .informacion-directivo {
-
-        padding: 40px;
-
-    }
-
-
-    .footer-contenedor {
-
-        flex-direction: column;
-
-        text-align: center;
-
-    }
-
-
-    .footer-bottom {
-
-        flex-direction: column;
-
-        align-items: center;
-
-        text-align: center;
-
-    }
-
-}
-
-
-/* =====================================
-   RESPONSIVE CELULARES
-===================================== */
-
-@media (max-width: 480px) {
-
-    header {
-
-        padding: 15px 5%;
-
-    }
-
-
-    .logo img {
-
-        height: 38px;
-
-    }
-
-
-    .logo h2 {
-
-        font-size: 16px;
-
-    }
-
 
     .hero-nosotros {
-
-        padding: 80px 6%;
-
-    }
-
-
-    .hero-nosotros h1 {
-
-        font-size: 35px;
-
-    }
-
-
-    .hero-nosotros p {
-
-        font-size: 16px;
-
-    }
-
-
-    .subtitulo {
-
-        font-size: 10px;
-
-        letter-spacing: 2px;
-
-    }
-
-
-    .mision-vision {
-
-        padding: 65px 6%;
-
-    }
-
-
-    .titulo-seccion h2 {
-
-        font-size: 32px;
-
-    }
-
-
-    .titulo-seccion p {
-
-        font-size: 16px;
-
-    }
-
-
-    .tarjeta {
-
-        padding: 35px 25px;
-
-    }
-
-
-    .tarjeta h3 {
-
-        font-size: 30px;
-
-    }
-
-
-    .tarjeta p {
-
-        font-size: 16px;
-
-    }
-
-
-    .equipo {
-
-        padding: 65px 6%;
-
-    }
-
-
-    .foto-directivo {
-
-        height: 380px;
-
-    }
-
-
-    .informacion-directivo {
-
-        padding: 30px 25px;
-
-    }
-
-
-    .informacion-directivo h3 {
-
-        font-size: 28px;
-
-    }
-
-
-    .informacion-directivo p {
-
-        font-size: 16px;
-
-    }
-
-
-    .contacto {
-
-        padding: 65px 6%;
-
-    }
-
-
-    .contacto h2 {
-
-        font-size: 35px;
-
-    }
-
-
-    .contacto p {
-
-        font-size: 17px;
-
-    }
-
-
-    footer {
-
-        padding: 50px 6% 25px;
-
-    }
-
-
-    .footer-logo {
-
-        flex-direction: column;
-
-        text-align: center;
-
-    }
-
-
-    .footer-logo h3 {
-
-        font-size: 28px;
-
-    }
-
-
-    .redes {
-
-        gap: 12px;
-
-    }
-
-
-    .redes a {
-
-        width: 48px;
-
-        height: 48px;
-
-    }
-
-}
-
-/* =====================================
-   JUSTIFICACIÓN DE TEXTOS MAGNIA
-===================================== */
-
-/* MISIÓN Y VISIÓN */
-
-.tarjeta p {
-
-    text-align: justify;
-
-    text-justify: inter-word;
-
-    line-height: 1.9;
-
-    hyphens: auto;
-
-}
-
-/* PERFILES DIRECTIVOS */
-
-.informacion-directivo p {
-
-    text-align: justify;
-
-    text-justify: inter-word;
-
-    line-height: 1.9;
-
-    hyphens: auto;
-
-}
-
-/* =====================================
-   POR QUE ELEGIRNOS
-===================================== */
-
-.porque-elegirnos {
-
-    backgr*und: linear-gradient(
-        120d*g,
-        #083A38,
-        #0B4A4*
-    );
-
-    padding: 95px 8%;
-
-  * color: white;
-
-}
-
-.contenedor-ele*irnos {
-
-    max-width: 1050px;
-
- *  margin: auto;
-
-    text-align: c*nter;
-
-}
-
-.etiqueta-elegirnos {
-
- *  display: block;
-
-    color: #9CCB3B;
-
-    font-size: 13px;
-
-    font-weight: 800;
-
-    letter-spacing: 3px;
-
-    margin-bottom: 20px;
-
-}
-
-.porque-elegirnos h2 {
-
-    font-family: 'Gliker', sans-serif;
-
-    font-size: 48px;
-
-    margin-bottom: 35px;
-
-}
-
-.porque-elegirnos h2 span {
-
-    font-family: 'Gliker', sans-serif;
-
-    color: #9CCB3B;
-
-}
-
-.porque-elegirnos p {
-
-    font-size: 19px;
-
-    line-height: 2;
-
-    text-align: justify;
-
-    text-justify: inter-word;
-
-    hyphens: auto;
-
-    color: #e8f1ef;
-
-}
-
-
-/* =====================================
-   VALORES CORPORATIVOS
-===================================== */
-
-.valores-corporativos {
-
-    padding: 100px 5%;
-
-    background: #F5F9F7;
-
-}
-
-
-/* CONTENEDOR DE LOS CINCO VALORES */
-
-.contenedor-valores {
-
-    display: grid;
-
-    grid-template-columns: repeat(5, minmax(0, 1fr));
-
-    gap: 18px;
-
-    max-width: 1350px;
-
-    margin: auto;
-
-}
-
-
-/* TARJETA INTERACTIVA */
-
-.tarjeta-valor {
-
-    width: 10*%;
-
-    height: 300px;
-
-    positi*n: relative;
-
-    perspective: 1000px;
-
-    border: none;
-
-    padding: 0;
-
-    background: transparent;
-
-    cursor: pointer;
-
-    font: inherit;
-
-    border-radius: 18px;
-
-}
-
-
-/* CONTENEDOR GIRATORIO */
-
-.valor-interior {
-
-   *position: relative;
-
-    display* block;
-
-    width: 100%;
-
-    hei*ht: 100%*
-
-    transition: transform 0.7* ease;
-
-    transform-style: prese*ve-3d;
-
-    border*radius:*18px;
-
-}
-
-
-/* EFECTO DE GIRO */
-
-@media (hover: hover) {
-
-    .tarjeta-valor:hover .valor-interior {
-
-        transform: rotateY(180deg);
-
-    }
-
-}
-
-.tarjeta-valor.girada .valor-interior {
-
-    transform: rotateY(180deg);
-
-}
-
-
-/* CARAS DE LA TARJETA */
-
-.valor-frente,
-.valor-atras {
-
-    position: absolute;
-
-    inset: 0;
-
-    display: flex;
-
-    flex-direction: column;
-
-    align-items: center;
-
-    justify-content: center;
-
-    border-radius: 18px;
-
-    overflow: hidden;
-
-    backface-visibility: hidden;
-
-    -webkit-backface-visibility: hidden;
-
-    box-shadow: 0 12px 30px rgba(0,0,0,0.12);
-
-}
-
-
-/* PARTE DELANTERA */
-
-.valor-frente {
-
-    background: #083A38;
-
-    color: white;
-
-}
-
-.valor-frente img {
-
-    position: absolute;
-
-    width: 100%;
-
-    height: 100%;
-
-    object-fit: cover;
-
-    inset: 0;
-
-}
-
-.valor-frente::after {
-
-    content: "";
-
-    position: absolute;
-
-    inset: 0;
-
-    background: linear-gradient(
-        to top,
-        rgba(4,43,45,0.95),
-        rgba(4,43,45,0.05) 65%
-    );
-
-}
-
-.nombre-valor {
-
-    position: absolute;
-
-    z-index: 2;
-
-    bottom: 25px;
-
-    left: 8px;
-
-    right: 8px;
-
-    font-family: 'Gliker', sans-serif;
-
-    font-size: clamp(17px, 1.7vw, 23px);
-
-    color: white;
-
-    text-align: center;
-
-}
-
-
-/* PARTE TRASERA */
-
-.valor-atras {
-
-    background: linear-gradient(
-        145deg,
-        #083A38,
-        #176E74
-    );
-
-    color: white;
-
-    transform: rotateY(180deg);
-
-    padding: 22px;
-
-    text-align: center;
-
-}
-
-.titulo-valor {
-
-    font-family: 'Gliker', sans-serif;
-
-    font-size: 24px;
-
-    color: #9CCB3B;
-
-    margin-bottom: 20px;
-
-}
-
-.descripcion-valor {
-
-    font-size: 15px;
-
-    line-height: 1.65;
-
-    color: white;
-
-}
-
-
-/* ACCESIBILIDAD */
-
-.tarjeta-valor:focus-visible {
-
-    outline: 3px solid #9CCB3B;
-
-    outline-offset: 5px;
-
-}
-
-.indicacion-valores {
-
-    text-align: center;
-
-    margin-top: 28px;
-
-    font-size: 14px;
-
-    color: #526768;
-
-}
-
-
-/* =====================================
-   RESPONSIVE TABLETS
-===================================== */
-
-@media (max-width: 1100px) {
-
-    .contenedor-valores {
-
-        grid-template-columns: repeat(3, minmax(0, 1fr));
-
-        justify-content: center;
-
-    }
-
-    .tarjeta-valor {
-
-        height: 290px;
-
-    }
-
-    .tarjeta-valor:nth-child(4) {
-
-        grid-column: 1 / 2;
-
-    }
-
-}
-
-
-/* =====================================
-   RESPONSIVE CELULARES
-===================================== */
-
-@media (max-width: 650px) {
-
-    .porque-elegirnos {
-
-        padding: 65px 6%;
-
-    }
-
-    .porque-elegirnos h2 {
-
-        font-size: 34px;
-
-    }
-
-    .porque-elegirnos p {
-
-        font-size: 16px;
-
-        line-height: 1.85;
-
-    }
-
-    .valores-corporativos {
-
-        padding: 65px 6%;
-
-    }
-
-    .contenedor-valores {
-
-        grid-template-columns: repeat(2, minmax(0, 1fr));
-
-        gap: 15px;
-
-    }
-
-    .tarjeta-valor {
-
-        height: 250px;
-
-    }
-
-    .tarjeta-valor:nth-child(4) {
-
-        grid-column: auto;
-
-    }
-
-    .tarjeta-valor:last-child {
-
-        grid-column: 1 / -1;
-
-        width: calc((100% - 15px) / 2);
-
-        justify-self: center;
-
-    }
-
-    .nombre-valor {
-
-        font-size: 17px;
-
-    }
-
-    .titulo-valor {
-
-        font-size: 19px;
-
-        margin-bottom: 12px;
-
-    }
-
-    .descripcion-valor {
-
-        font-size: 13px;
-
-        line-height: 1.5;
-
-    }
-
-    .valor-atras {
-
-        padding: 12px;
-
-    }
-
-}
-
-
-/* CELULARES MUY PEQUEÑOS */
-
-@media (max-width: 360px) {
-
-    .contenedor-valores {
-
-        grid-template-columns: 1fr;
-
-    }
-
-    .tarjeta-valor,
-    .tarjeta-valor:last-child {
-
-        width: min(100%, 280px);
-
-        height: 280px;
-
-        grid-column: auto;
-
-        justify-self: center;
-
-    }
-
-}
-
-/* =====================================
-   MAGNIA - POR QUE ELEGIRNOS
-===================================== */
-
-.porque-elegirnos {
-
-    background: linear-gradient(
-        120deg,
-        #083A38,
-        #0B4A44
-    );
-
-    color: white;
-
-    padding: 65px 8% 55px;
-
-}
-
-.contenedor-elegirnos {
-
-    max-width: 1050px;
-
-    margin: 0 auto;
-
-    text-align: center;
-
-}
-
-.etiqueta-elegirnos {
-
-    display: block;
-
-    color: #9CCB3B;
-
-    font-size: 13px;
-
-    font-weight: 800;
-
-    letter-spacing: 3px;
-
-    margin-bottom: 15px;
-
-}
-
-.porque-elegirnos h2 {
-
-    font-family: 'Gliker', sans-serif;
-
-    font-size: 45px;
-
-    margin-bottom: 25px;
-
-}
-
-.porque-elegirnos h2 span {
-
-    font-family: 'Gliker', sans-serif;
-
-    color: #9CCB3B;
-
-}
-
-.porque-elegirnos p {
-
-    font-size: 18px;
-
-    line-height: 1.8;
-
-    text-align: justify;
-
-    text-justify: inter-word;
-
-    hyphens: auto;
-
-    color: #ffffff;
-
-}
-
-
-/* =====================================
-   MAGNIA - VALORES CORPORATIVOS
-===================================== */
-
-.valores-corporativos {
-
-    background: #F5F9F7;
-
-    padding: 55px 5% 75px;
-
-}
-
-/* TITULO DE LA SECCION */
-
-.valores-corporativos .titulo-seccion {
-
-    margin-bottom: 35px;
-
-}
-
-/* CONTENEDOR DE LOS CINCO VALORES */
-
-.contenedor-valores {
-
-    display: grid;
-
-    grid-template-columns: repeat(5, minmax(0, 1fr));
-
-    gap: 18px;
-
-    width: 100%;
-
-    max-width: 1150px;
-
-    margin: 0 auto;
-
-    align-items: center;
-
-}
-
-/* TARJETAS */
-
-.tarjeta-valor {
-
-    position: relative;
-
-    width: 100%;
-
-    height: 230px;
-
-    padding: 0;
-
-    border: none;
-
-    border-radius: 18px;
-
-    background: transparent;
-
-    cursor: pointer;
-
-    perspective: 1000px;
-
-    font: inherit;
-
-}
-
-/* CONTENEDOR GIRATORIO */
-
-.valor-interior {
-
-    position: relative;
-
-    display: block;
-
-    width: 100%;
-
-    height: 100%;
-
-    border-radius: 18px;
-
-    transform-style: preserve-3d;
-
-    transition: transform 0.7s ease;
-
-}
-
-/* GIRO CON EL MOUSE */
-
-@media (hover: hover) {
-
-    .tarjeta-valor:hover .valor-interior {
-
-        transform: rotateY(180deg);
-
-    }
-
-}
-
-/* GIRO AL HACER CLIC */
-
-.tarjeta-valor.girada .valor-interior {
-
-    transform: rotateY(180deg);
-
-}
-
-/* FRENTE Y REVERSO */
-
-.valor-frente,
-.valor-atras {
-
-    position: absolute;
-
-    inset: 0;
-
-    display: flex;
-
-    flex-direction: column;
-
-    align-items: center;
-
-    justify-content: center;
-
-    width: 100%;
-
-    height: 100%;
-
-    padding: 20px;
-
-    border-radius: 18px;
-
-    overflow: hidden;
-
-    backface-visibility: hidden;
-
-    -webkit-backface-visibility: hidden;
-
-    box-shadow: 0 10px 25px rgba(0,0,0,0.10);
-
-}
-
-/* PARTE DELANTERA */
-
-.valor-frente {
-
-    background: #ffffff;
-
-    border: 2px solid rgba(23,110,116,0.15);
-
-}
-
-/* IMAGEN PEQUEÑA Y CENTRADA */
-
-.valor-frente img {
-
-    position: static;
-
-    display: block;
-
-    width: 95px;
-
-    height: 95px;
-
-    max-width: 100%;
-
-    object-fit: contain;
-
-    border-radius: 16px;
-
-    margin-bottom: 20px;
-
-}
-
-/* ELIMINAR OSCURECIMIENTO ANTERIOR */
-
-.valor-frente::after {
-
-    content: none;
-
-}
-
-/* NOMBRE DEL VALOR */
-
-.nombre-valor {
-
-    position: static;
-
-    display: block;
-
-    font-family: 'Gliker', sans-serif;
-
-    font-size: 21px;
-
-    color: #083A38;
-
-    text-align: center;
-
-}
-
-/* PARTE POSTERIOR */
-
-.valor-atras {
-
-    background: linear-gradient(
-        145deg,
-        #083A38,
-        #176E74
-    );
-
-    color: white;
-
-    transform: rotateY(180deg);
-
-    text-align: center;
-
-}
-
-/* TITULO POSTERIOR */
-
-.titulo-valor {
-
-    font-family: 'Gliker', sans-serif;
-
-    font-size: 22px;
-
-    color: #9CCB3B;
-
-    margin-bottom: 15px;
-
-}
-
-/* DESCRIPCION DEL VALOR */
-
-.descripcion-valor {
-
-    font-size: 14px;
-
-    line-height: 1.6;
-
-    color: white;
-
-    text-align: center;
-
-}
-
-/* EFECTO DE ENFOQUE */
-
-.tarjeta-valor:focus-visible {
-
-    outline: 3px solid #9CCB3B;
-
-    outline-offset: 5px;
-
-}
-
-/* INDICACION */
-
-.indicacion-valores {
-
-    text-align: center;
-
-    margin-top: 25px;
-
-    font-size: 14px;
-
-    color: #526768;
-
-}
-
-
-/* =====================================
-   RESPONSIVE TABLETS
-===================================== */
-
-@media (max-width: 1100px) {
-
-    .contenedor-valores {
-
-        grid-template-columns: repeat(3, minmax(0, 1fr));
-
-        max-width: 750px;
-
-    }
-
-    .tarjeta-valor:nth-child(4) {
-
-        grid-column: 1 / 2;
-
-    }
-
-}
-
-
-/* =====================================
-   RESPONSIVE CELULARES
-===================================== */
-
-@media (max-width: 650px) {
-
-    .porque-elegirnos {
-
-        padding: 50px 6% 45px;
-
-    }
-
-    .porque-elegirnos h2 {
-
-        font-size: 32px;
-
-    }
-
-    .porque-elegirnos p {
-
-        font-size: 16px;
-
-        line-height: 1.8;
-
-    }
-
-    .valores-corporativos {
-
-        padding: 45px 6% 60px;
-
-    }
-
-    .contenedor-valores {
-
-        grid-template-columns: repeat(2, minmax(0, 1fr));
-
-        gap: 15px;
-
-    }
-
-    .tarjeta-valor {
-
-        height: 220px;
-
-    }
-
-    .tarjeta-valor:nth-child(4) {
-
-        grid-column: auto;
-
-    }
-
-    .tarjeta-valor:last-child {
-
-        grid-column: 1 / -1;
-
-        width: calc((100% - 15px) / 2);
-
-        justify-self: center;
-
-    }
-
-    .valor-frente img {
-
-        width: 75px;
-
-        height: 75px;
-
-        margin-bottom: 15px;
-
-    }
-
-    .nombre-valor {
-
-        font-size: 16px;
-
-    }
-
-    .titulo-valor {
-
-        font-size: 18px;
-
-        margin-bottom: 10px;
-
-    }
-
-    .descripcion-valor {
-
-        font-size: 12px;
-
-        line-height: 1.5;
-
-    }
-
-    .valor-atras {
-
-        padding: 12px;
-
-    }
-
-}
-
-
-/* =====================================
-   CELULARES MUY PEQUEÑOS
-===================================== */
-
-@media (max-width: 360px) {
-
-    .contenedor-valores {
-
-        grid-template-columns: 1fr;
-
-    }
-
-    .tarjeta-valor,
-    .tarjeta-valor:last-child {
-
-        width: min(100%, 260px);
-
-        height: 240px;
-
-        grid-column: auto;
-
-        justify-self: center;
-
-    }
-
-}
-
-
-/* =====================================
-   MAGNIA - POR QUE ELEGIRNOS
-===================================== */
-
-.porque-elegirnos {
-
-    background: linear-gradient(
-        120deg,
-        #083A38,
-        #0B4A44
-    );
-
-    color: white;
-
-    padding: 65px 8% 55px;
-
-}
-
-.contenedor-elegirnos {
-
-    max-width: 1050px;
-
-    margin: 0 auto;
-
-    text-align: center;
-
-}
-
-.etiqueta-elegirnos {
-
-    display: block;
-
-    color: #9CCB3B;
-
-    font-size: 13px;
-
-    font-weight: 800;
-
-    letter-spacing: 3px;
-
-    margin-bottom: 15px;
-
-}
-
-.porque-elegirnos h2 {
-
-    font-family: 'Gliker', sans-serif;
-
-    font-size: 45px;
-
-    margin-bottom: 25px;
-
-}
-
-.porque-elegirnos h2 span {
-
-    font-family: 'Gliker', sans-serif;
-
-    color: #9CCB3B;
-
-}
-
-.porque-elegirnos p {
-
-    font-size: 18px;
-
-    line-height: 1.8;
-
-    text-align: justify;
-
-    text-justify: inter-word;
-
-    hyphens: auto;
-
-    color: #ffffff;
-
-}
-
-
-/* =====================================
-   MAGNIA - VALORES CORPORATIVOS
-===================================== */
-
-.valores-corporativos {
-
-    background: #F5F9F7;
-
-    padding: 55px 5% 75px;
-
-}
-
-/* TITULO DE LA SECCION */
-
-.valores-corporativos .titulo-seccion {
-
-    margin-bottom: 35px;
-
-}
-
-/* CONTENEDOR DE LOS CINCO VALORES */
-
-.contenedor-valores {
-
-    display: grid;
-
-    grid-template-columns: repeat(5, minmax(0, 1fr));
-
-    gap: 18px;
-
-    width: 100%;
-
-    max-width: 1150px;
-
-    margin: 0 auto;
-
-    align-items: center;
-
-}
-
-/* TARJETAS */
-
-.tarjeta-valor {
-
-    position: relative;
-
-    width: 100%;
-
-    height: 230px;
-
-    padding: 0;
-
-    border: none;
-
-    border-radius: 18px;
-
-    background: transparent;
-
-    cursor: pointer;
-
-    perspective: 1000px;
-
-    font: inherit;
-
-}
-
-/* CONTENEDOR GIRATORIO */
-
-.valor-interior {
-
-    position: relative;
-
-    display: block;
-
-    width: 100%;
-
-    height: 100%;
-
-    border-radius: 18px;
-
-    transform-style: preserve-3d;
-
-    transition: transform 0.7s ease;
-
-}
-
-/* GIRO CON EL MOUSE */
-
-@media (hover: hover) {
-
-    .tarjeta-valor:hover .valor-interior {
-
-        transform: rotateY(180deg);
-
-    }
-
-}
-
-/* GIRO AL HACER CLIC */
-
-.tarjeta-valor.girada .valor-interior {
-
-    transform: rotateY(180deg);
-
-}
-
-/* FRENTE Y REVERSO */
-
-.valor-frente,
-.valor-atras {
-
-    position: absolute;
-
-    inset: 0;
-
-    display: flex;
-
-    flex-direction: column;
-
-    align-items: center;
-
-    justify-content: center;
-
-    width: 100%;
-
-    height: 100%;
-
-    padding: 20px;
-
-    border-radius: 18px;
-
-    overflow: hidden;
-
-    backface-visibility: hidden;
-
-    -webkit-backface-visibility: hidden;
-
-    box-shadow: 0 10px 25px rgba(0,0,0,0.10);
-
-}
-
-/* PARTE DELANTERA */
-
-.valor-frente {
-
-    background: #ffffff;
-
-    border: 2px solid rgba(23,110,116,0.15);
-
-}
-
-/* IMAGEN PEQUEÑA Y CENTRADA */
-
-.valor-frente img {
-
-    position: static;
-
-    display: block;
-
-    width: 95px;
-
-    height: 95px;
-
-    max-width: 100%;
-
-    object-fit: contain;
-
-    border-radius: 16px;
-
-    margin-bottom: 20px;
-
-}
-
-/* ELIMINAR OSCURECIMIENTO ANTERIOR */
-
-.valor-frente::after {
-
-    content: none;
-
-}
-
-/* NOMBRE DEL VALOR */
-
-.nombre-valor {
-
-    position: static;
-
-    display: block;
-
-    font-family: 'Gliker', sans-serif;
-
-    font-size: 21px;
-
-    color: #083A38;
-
-    text-align: center;
-
-}
-
-/* PARTE POSTERIOR */
-
-.valor-atras {
-
-    background: linear-gradient(
-        145deg,
-        #083A38,
-        #176E74
-    );
-
-    color: white;
-
-    transform: rotateY(180deg);
-
-    text-align: center;
-
-}
-
-/* TITULO POSTERIOR */
-
-.titulo-valor {
-
-    font-family: 'Gliker', sans-serif;
-
-    font-size: 22px;
-
-    color: #9CCB3B;
-
-    margin-bottom: 15px;
-
-}
-
-/* DESCRIPCION DEL VALOR */
-
-.descripcion-valor {
-
-    font-size: 14px;
-
-    line-height: 1.6;
-
-    color: white;
-
-    text-align: center;
-
-}
-
-/* EFECTO DE ENFOQUE */
-
-.tarjeta-valor:focus-visible {
-
-    outline: 3px solid #9CCB3B;
-
-    outline-offset: 5px;
-
-}
-
-/* INDICACION */
-
-.indicacion-valores {
-
-    text-align: center;
-
-    margin-top: 25px;
-
-    font-size: 14px;
-
-    color: #526768;
-
-}
-
-
-/* =====================================
-   RESPONSIVE TABLETS
-===================================== */
-
-@media (max-width: 1100px) {
-
-    .contenedor-valores {
-
-        grid-template-columns: repeat(3, minmax(0, 1fr));
-
-        max-width: 750px;
-
-    }
-
-    .tarjeta-valor:nth-child(4) {
-
-        grid-column: 1 / 2;
-
-    }
-
-}
-
-
-/* =====================================
-   RESPONSIVE CELULARES
-===================================== */
-
-@media (max-width: 650px) {
-
-    .porque-elegirnos {
-
-        padding: 50px 6% 45px;
-
-    }
-
-    .porque-elegirnos h2 {
-
-        font-size: 32px;
-
-    }
-
-    .porque-elegirnos p {
-
-        font-size: 16px;
-
-        line-height: 1.8;
-
-    }
-
-    .valores-corporativos {
-
-        padding: 45px 6% 60px;
-
-    }
-
-    .contenedor-valores {
-
-        grid-template-columns: repeat(2, minmax(0, 1fr));
-
-        gap: 15px;
-
-    }
-
-    .tarjeta-valor {
-
-        height: 220px;
-
-    }
-
-    .tarjeta-valor:nth-child(4) {
-
-        grid-column: auto;
-
-    }
-
-    .tarjeta-valor:last-child {
-
-        grid-column: 1 / -1;
-
-        width: calc((100% - 15px) / 2);
-
-        justify-self: center;
-
-    }
-
-    .valor-frente img {
-
-        width: 75px;
-
-        height: 75px;
-
-        margin-bottom: 15px;
-
-    }
-
-    .nombre-valor {
-
-        font-size: 16px;
-
-    }
-
-    .titulo-valor {
-
-        font-size: 18px;
-
-        margin-bottom: 10px;
-
-    }
-
-    .descripcion-valor {
-
-        font-size: 12px;
-
-        line-height: 1.5;
-
-    }
-
-    .valor-atras {
-
-        padding: 12px;
-
-    }
-
-}
-
-
-/* =====================================
-   CELULARES MUY PEQUEÑOS
-===================================== */
-
-@media (max-width: 360px) {
-
-    .contenedor-valores {
-
-        grid-template-columns: 1fr;
-
-    }
-
-    .tarjeta-valor,
-    .tarjeta-valor:last-child {
-
-        width: min(100%, 260px);
-
-        height: 240px;
-
-        grid-column: auto;
-
-        justify-self: center;
-
-    }
-
-}
-
-
-/* =====================================
-   MAGNIA - POR QUE ELEGIRNOS
-===================================== */
-
-.porque-elegirnos {
-
-    background: linear-gradient(
-        120deg,
-        #083A38,
-        #0B4A44
-    );
-
-    color: white;
-
-    padding: 65px 8% 55px;
-
-}
-
-.contenedor-elegirnos {
-
-    max-width: 1050px;
-
-    margin: 0 auto;
-
-    text-align: center;
-
-}
-
-.etiqueta-elegirnos {
-
-    display: block;
-
-    color: #9CCB3B;
-
-    font-size: 13px;
-
-    font-weight: 800;
-
-    letter-spacing: 3px;
-
-    margin-bottom: 15px;
-
-}
-
-.porque-elegirnos h2 {
-
-    font-family: 'Gliker', sans-serif;
-
-    font-size: 45px;
-
-    margin-bottom: 25px;
-
-}
-
-.porque-elegirnos h2 span {
-
-    font-family: 'Gliker', sans-serif;
-
-    color: #9CCB3B;
-
-}
-
-.porque-elegirnos p {
-
-    font-size: 18px;
-
-    line-height: 1.8;
-
-    text-align: justify;
-
-    text-justify: inter-word;
-
-    hyphens: auto;
-
-    color: #ffffff;
-
-}
-
-
-/* =====================================
-   MAGNIA - VALORES CORPORATIVOS
-===================================== */
-
-.valores-corporativos {
-
-    background: #F5F9F7;
-
-    padding: 55px 5% 75px;
-
-}
-
-/* TITULO DE LA SECCION */
-
-.valores-corporativos .titulo-seccion {
-
-    margin-bottom: 35px;
-
-}
-
-/* CONTENEDOR DE LOS CINCO VALORES */
-
-.contenedor-valores {
-
-    display: grid;
-
-    grid-template-columns: repeat(5, minmax(0, 1fr));
-
-    gap: 18px;
-
-    width: 100%;
-
-    max-width: 1150px;
-
-    margin: 0 auto;
-
-    align-items: center;
-
-}
-
-/* TARJETAS */
-
-.tarjeta-valor {
-
-    position: relative;
-
-    width: 100%;
-
-    height: 230px;
-
-    padding: 0;
-
-    border: none;
-
-    border-radius: 18px;
-
-    background: transparent;
-
-    cursor: pointer;
-
-    perspective: 1000px;
-
-    font: inherit;
-
-}
-
-/* CONTENEDOR GIRATORIO */
-
-.valor-interior {
-
-    position: relative;
-
-    display: block;
-
-    width: 100%;
-
-    height: 100%;
-
-    border-radius: 18px;
-
-    transform-style: preserve-3d;
-
-    transition: transform 0.7s ease;
-
-}
-
-/* GIRO CON EL MOUSE */
-
-@media (hover: hover) {
-
-    .tarjeta-valor:hover .valor-interior {
-
-        transform: rotateY(180deg);
-
-    }
-
-}
-
-/* GIRO AL HACER CLIC */
-
-.tarjeta-valor.girada .valor-interior {
-
-    transform: rotateY(180deg);
-
-}
-
-/* FRENTE Y REVERSO */
-
-.valor-frente,
-.valor-atras {
-
-    position: absolute;
-
-    inset: 0;
-
-    display: flex;
-
-    flex-direction: column;
-
-    align-items: center;
-
-    justify-content: center;
-
-    width: 100%;
-
-    height: 100%;
-
-    padding: 20px;
-
-    border-radius: 18px;
-
-    overflow: hidden;
-
-    backface-visibility: hidden;
-
-    -webkit-backface-visibility: hidden;
-
-    box-shadow: 0 10px 25px rgba(0,0,0,0.10);
-
-}
-
-/* PARTE DELANTERA */
-
-.valor-frente {
-
-    background: #ffffff;
-
-    border: 2px solid rgba(23,110,116,0.15);
-
-}
-
-/* IMAGEN PEQUEÑA Y CENTRADA */
-
-.valor-frente img {
-
-    position: static;
-
-    display: block;
-
-    width: 95px;
-
-    height: 95px;
-
-    max-width: 100%;
-
-    object-fit: contain;
-
-    border-radius: 16px;
-
-    margin-bottom: 20px;
-
-}
-
-/* ELIMINAR OSCURECIMIENTO ANTERIOR */
-
-.valor-frente::after {
-
-    content: none;
-
-}
-
-/* NOMBRE DEL VALOR */
-
-.nombre-valor {
-
-    position: static;
-
-    display: block;
-
-    font-family: 'Gliker', sans-serif;
-
-    font-size: 21px;
-
-    color: #083A38;
-
-    text-align: center;
-
-}
-
-/* PARTE POSTERIOR */
-
-.valor-atras {
-
-    background: linear-gradient(
-        145deg,
-        #083A38,
-        #176E74
-    );
-
-    color: white;
-
-    transform: rotateY(180deg);
-
-    text-align: center;
-
-}
-
-/* TITULO POSTERIOR */
-
-.titulo-valor {
-
-    font-family: 'Gliker', sans-serif;
-
-    font-size: 22px;
-
-    color: #9CCB3B;
-
-    margin-bottom: 15px;
-
-}
-
-/* DESCRIPCION DEL VALOR */
-
-.descripcion-valor {
-
-    font-size: 14px;
-
-    line-height: 1.6;
-
-    color: white;
-
-    text-align: center;
-
-}
-
-/* EFECTO DE ENFOQUE */
-
-.tarjeta-valor:focus-visible {
-
-    outline: 3px solid #9CCB3B;
-
-    outline-offset: 5px;
-
-}
-
-/* INDICACION */
-
-.indicacion-valores {
-
-    text-align: center;
-
-    margin-top: 25px;
-
-    font-size: 14px;
-
-    color: #526768;
-
-}
-
-
-/* =====================================
-   RESPONSIVE TABLETS
-===================================== */
-
-@media (max-width: 1100px) {
-
-    .contenedor-valores {
-
-        grid-template-columns: repeat(3, minmax(0, 1fr));
-
-        max-width: 750px;
-
-    }
-
-    .tarjeta-valor:nth-child(4) {
-
-        grid-column: 1 / 2;
-
-    }
-
-}
-
-
-/* =====================================
-   RESPONSIVE CELULARES
-===================================== */
-
-@media (max-width: 650px) {
-
-    .porque-elegirnos {
-
-        padding: 50px 6% 45px;
-
-    }
-
-    .porque-elegirnos h2 {
-
-        font-size: 32px;
-
-    }
-
-    .porque-elegirnos p {
-
-        font-size: 16px;
-
-        line-height: 1.8;
-
-    }
-
-    .valores-corporativos {
-
-        padding: 45px 6% 60px;
-
-    }
-
-    .contenedor-valores {
-
-        grid-template-columns: repeat(2, minmax(0, 1fr));
-
-        gap: 15px;
-
-    }
-
-    .tarjeta-valor {
-
-        height: 220px;
-
-    }
-
-    .tarjeta-valor:nth-child(4) {
-
-        grid-column: auto;
-
-    }
-
-    .tarjeta-valor:last-child {
-
-        grid-column: 1 / -1;
-
-        width: calc((100% - 15px) / 2);
-
-        justify-self: center;
-
-    }
-
-    .valor-frente img {
-
-        width: 75px;
-
-        height: 75px;
-
-        margin-bottom: 15px;
-
-    }
-
-    .nombre-valor {
-
-        font-size: 16px;
-
-    }
-
-    .titulo-valor {
-
-        font-size: 18px;
-
-        margin-bottom: 10px;
-
-    }
-
-    .descripcion-valor {
-
-        font-size: 12px;
-
-        line-height: 1.5;
-
-    }
-
-    .valor-atras {
-
-        padding: 12px;
-
-    }
-
-}
-
-
-/* =====================================
-   CELULARES MUY PEQUEÑOS
-===================================== */
-
-@media (max-width: 360px) {
-
-    .contenedor-valores {
-
-        grid-template-columns: 1fr;
-
-    }
-
-    .tarjeta-valor,
-    .tarjeta-valor:last-child {
-
-        width: min(100%, 260px);
-
-        height: 240px;
-
-        grid-column: auto;
-
-        justify-self: center;
-
-    }
-
-}
-
-
-/* =====================================
-   ACCESIBILIDAD
-===================================== */
-
-@media (prefers-reduced-motion: reduce) {
-
-    .valor-interior {
-
-        transition: none;
-
-    }
-
-}
-
-/* =====================================
-   GIRO DE VALORES EN CELULARES
-===================================== */
-
-/* PERMITIR INTERACCION TACTIL */
-
-.tarjeta-valor {
-
-    cursor: pointer;
-
-    touch-action: manipulation;
-
-    -webkit-tap-highlight-color: transparent;
-
-}
-
-/* GIRO AL TOCAR LA TARJETA */
-
-.tarjeta-valor.girada .valor-interior {
-
-    transform: rotateY(180deg);
-
-}
-
-/* CONSERVAR EL EFECTO 3D */
-
-.valor-interior {
-
-    transform-style: preserve-3d;
-
-    -webkit-transform-style: preserve-3d;
-
-}
-
-/* OCULTAR LA CARA CONTRARIA */
-
-.valor-frente,
-.valor-atras {
-
-    backface-visibility: hidden;
-
-    -webkit-backface-visibility: hidden;
-
-}
-
-/* AJUSTES PARA CELULARES */
-
-@media (max-width: 650x) {
-
-    .tarjeta-valor {
-
-       perspective: 1000px;
-
-        -wekit-perspective: 1000px;
-
-    }
-
-   .valor-interior {
-
-        transition: transform 0.7s ease;
-
-    }
-}
-
-/* =====================================
-   MAGNIA - AJUSTE DE ESPACIOS
-   ENTRE SECCIONES
-===================================== */
-
-/* SECCION CONOCE MAGNIA */
-
-.hero-nosotros {
-
-    padding: 65px 8%;
-
-}
-
-/* SECCION MISION Y VISION */
-
-.mision-vision {
-
-    padding: 55px 8% 65px;
-
-}
-
-/* TITULOS DE SECCIONES */
-
-.titulo-seccion {
-
-    margin-bottom: 35px;
-
-}
-
-/* SECCION POR QUE ELEGIRNOS */
-
-.porque-elegirnos {
-
-    padding: 55px 8%;
-
-}
-
-/* SECCION VALORES CORPORATIVOS */
-
-.valores-corporativos {
-
-    padding: 50px 5% 65px;
-
-}
-
-/* SECCION EQUIPO DIRECTIVO */
-
-.equipo {
-
-    padding: 65px 8%;
-
-}
-
-/* SECCION CONTACTO */
-
-.contacto {
-
-    padding: 65px 8%;
-
-}
-
-
-/* =====================================
-   AJUSTES PARA CELULARES
-===================================== */
-
-@media (max-width: 650px) {
-
-    .hero-nosotros {
-
-        padding: 55px 6%;
-
-    }
-
-    .mision-vision {
-
-        padding: 45px 6% 55px;
-
-    }
-
-    .titulo-seccion {
-
-        margin-bottom: 28px;
-
-    }
-
-    .porque-elegirnos {
-
-        padding: 45px 6%;
-
-    }
-
-    .valores-corporativos {
-
-        padding: 45px 6% 55px;
-
-    }
-
-    .equipo {
-
-        padding: 50px 6%;
-
-    }
-
-    .contacto {
-
-        padding: 55px 6%;
-
-    }
-
-}
-
-/* =====================================
-   AJUSTE DE ESPACIO ENTRE VALORES
-   Y EQUIPO DIRECTIVO
-===================================== */
-
-/* REDUCIR ESPACIO DEBAJO DE LOS VALORES */
-
-.valores-corporativos {
-
-    padding-bottom: 25px;
-
-}
-
-/* REDUCIR ESPACIO ENCIMA DEL EQUIPO */
-
-.equipo {
-
-    padding-top: 35px;
-
-}
-
-/* AJUSTE PARA CELULARES */
-
-@media (max-width: 650px) {
-
-    .valores-corporativos {
-
-        padding-bottom: 20px;
-
-    }
-
-    .equipo {
-
-        padding-top: 30px;
-
-    }
-
-}
-
-/* =====================================
-   AJUSTE ENTRE MISION, VISION
-   Y POR QUE ELEGIRNOS
-===================================== */
-
-/* REDUCIR ESPACIO DEBAJO DE LAS TARJETAS */
-
-.mision-vision {
-
-    padding-bottom: 25px;
-
-}
-
-/* REDUCIR ESPACIO SUPERIOR DE POR QUE ELEGIRNOS */
-
-.porque-elegirnos {
-
-    padding-top: 35px;
-
-}
-
-
-/* =====================================
-   AJUSTE RESPONSIVE CELULARES
-===================================== */
-
-@media (max-width: 650px) {
-
-    .mision-vision {
-
-        padding-bottom: 20px;
-
-    }
-
-    .porque-elegirnos {
-
-        padding-top: 30px;
-
-    }
-
-}
-
-/* =====================================
-   MAGNIA - HERO QUIENES SOMOS
-   IMAGEN CON DEGRADADO A LA DERECHA
-===================================== */
-
-.hero-nosotros {
-
-    width: 100%;
-
-    min-height: 550px;
-
-    position: relative;
-
-    display: flex;
-
-    align-items: center;
-
-    justify-content: flex-end;
-
-    background-image: url("img/quienessomosprincipal.jpg");
-
-    background-size: cover;
-
-    background-position: center;
-
-    background-repeat: no-repeat;
-
-    padding: 80px 8%;
-
-    overflow: hidden;
-
-}
-
-
-/* DEGRADADO DE DERECHA A IZQUIERDA */
-
-.overlay-nosotros {
-
-    position: absolute;
-
-    inset: 0;
-
-    background: linear-gradient(
-
-        270deg,
-
-        rgba(8,58,56,0.96) 0%,
-
-        rgba(8,58,56,0.90) 25%,
-
-        rgba(8,58,56,0.65) 40%,
-
-        rgba(8,58,56,0.15) 50%,
-
-        rgba(8,58,56,0) 60%
-
-    );
-
-    z-index: 1;
-
-    pointer-events: none;
-
-}
-
-
-/* TEXTO DEL HERO */
-
-.hero-nosotros .hero-contenido {
-
-    position: relative;
-
-    z-index: 2;
-
-    width: 100%;
-
-    max-width: 560px;
-
-    margin: 0;
-
-    text-align: right;
-
-    color: white;
-
-}
-
-
-/* SUBTITULO */
-
-.hero-nosotros .subtitulo {
-
-    display: block;
-
-    color: #9CCB3B;
-
-    font-size: 12px;
-
-    font-weight: 700;
-
-    letter-spacing: 3px;
-
-    margin-bottom: 25px;
-
-}
-
-
-/* TITULO PRINCIPAL */
-
-.hero-nosotros h1 {
-
-    font-family: 'Gliker', sans-serif;
-
-    font-size: clamp(40px, 5vw, 65px);
-
-    line-height: 1.05;
-
-    margin: 0 0 25px;
-
-    color: white;
-
-}
-
-
-/* PALABRA MAGNIA */
-
-.hero-nosotros h1 span {
-
-    font-family: 'Gliker', sans-serif;
-
-    color: #9CCB3B;
-
-}
-
-
-/* DESCRIPCION */
-
-.hero-nosotros p {
-
-    font-size: 18px;
-
-    line-height: 1.7;
-
-    color: white;
-
-    max-width: 550px;
-
-    margin: 0 0 0 auto;
-
-}
-
-
-/* =====================================
-   RESPONSIVE TABLETS
-===================================== */
-
-@media (max-width: 900px) {
-
-    .hero-nosotros {
-
         min-height: 480px;
-
         padding: 65px 6%;
-
         background-position: 42% center;
-
     }
 
     .overlay-nosotros {
-
         background: linear-gradient(
-
             270deg,
-
             rgba(8,58,56,0.96) 0%,
-
             rgba(8,58,56,0.88) 35%,
-
             rgba(8,58,56,0.45) 65%,
-
             rgba(8,58,56,0.10) 100%
-
         );
-
     }
 
     .hero-nosotros .hero-contenido {
-
         max-width: 480px;
-
     }
 
     .hero-nosotros h1 {
-
         font-size: 45px;
+    }
 
+    .contenedor-mision-vision {
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+
+    .contenedor-mision-vision .tarjeta {
+        height: auto;
+        padding: 30px 28px 25px;
+    }
+
+    .contenedor-mision-vision .tarjeta p {
+        font-size: 16px;
+        line-height: 1.7;
+    }
+
+    .perfil-directivo,
+    .perfil-invertido {
+        grid-template-columns: 1fr;
+    }
+
+    .foto-directivo {
+        min-height: 0;
+        height: 450px;
+    }
+
+    .perfil-invertido .foto-directivo {
+        order: 1;
+    }
+
+    .perfil-invertido .informacion-directivo {
+        order: 2;
+    }
+
+    .informacion-directivo {
+        padding: 40px;
+    }
+
+    .footer-contenedor {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .footer-bottom {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
     }
 
 }
@@ -3687,211 +963,259 @@ footer hr {
 
 /* =====================================
    RESPONSIVE CELULARES
+   HASTA 650PX
+===================================== */
+
+@media (max-width: 650px) {
+
+    .hero-nosotros {
+        padding: 55px 6%;
+    }
+
+    .mision-vision {
+        padding: 45px 6% 20px;
+    }
+
+    .titulo-seccion {
+        margin-bottom: 28px;
+    }
+
+    .porque-elegirnos {
+        padding: 30px 6% 45px;
+    }
+
+    .porque-elegirnos h2 {
+        font-size: 32px;
+    }
+
+    .porque-elegirnos p {
+        font-size: 16px;
+        line-height: 1.8;
+    }
+
+    .valores-corporativos {
+        padding: 45px 6% 20px;
+    }
+
+    .contenedor-valores {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 15px;
+    }
+
+    .tarjeta-valor {
+        height: 220px;
+    }
+
+    .tarjeta-valor:nth-child(4) {
+        grid-column: auto;
+    }
+
+    .tarjeta-valor:last-child {
+        grid-column: 1 / -1;
+        width: calc((100% - 15px) / 2);
+        justify-self: center;
+    }
+
+    .valor-frente img {
+        width: 75px;
+        height: 75px;
+        margin-bottom: 15px;
+    }
+
+    .nombre-valor {
+        font-size: 16px;
+    }
+
+    .titulo-valor {
+        font-size: 18px;
+        margin-bottom: 10px;
+    }
+
+    .descripcion-valor {
+        font-size: 12px;
+        line-height: 1.5;
+    }
+
+    .valor-atras {
+        padding: 12px;
+    }
+
+    .equipo {
+        padding: 30px 6% 50px;
+    }
+
+    .contacto {
+        padding: 55px 6%;
+    }
+
+}
+
+
+/* =====================================
+   RESPONSIVE HERO
+   HASTA 600PX
 ===================================== */
 
 @media (max-width: 600px) {
 
     .hero-nosotros {
-
         min-height: 450px;
-
         padding: 70px 6%;
-
         background-position: 40% center;
-
         justify-content: center;
-
     }
-
-    /* DEGRADADO ADAPTADO AL CELULAR */
 
     .overlay-nosotros {
-
         background: linear-gradient(
-
             180deg,
-
             rgba(8,58,56,0.45) 0%,
-
             rgba(8,58,56,0.70) 40%,
-
             rgba(8,58,56,0.95) 100%
-
         );
-
     }
 
-    /* TEXTO CENTRADO EN CELULAR */
-
     .hero-nosotros .hero-contenido {
-
         width: 100%;
-
         max-width: 100%;
-
         text-align: center;
-
     }
 
     .hero-nosotros .subtitulo {
-
         font-size: 10px;
-
         letter-spacing: 2px;
-
         margin-bottom: 20px;
-
     }
 
     .hero-nosotros h1 {
-
         font-size: clamp(32px, 8vw, 42px);
-
         line-height: 1.1;
-
     }
 
     .hero-nosotros p {
-
         font-size: 16px;
-
         line-height: 1.6;
-
         margin: 0 auto;
-
     }
-
-}
-
-/* =====================================
-   MAGNIA - AJUSTE FINAL
-   TARJETAS MISION Y VISION
-===================================== */
-
-/* CONTENEDOR DE LAS DOS TARJETAS */
-
-.contenedor-mision-vision {
-
-    display: grid;
-
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-
-    align-items: stretch;
-
-    gap: 35px;
-
-}
-
-/* TARJETAS DEL MISMO TAMAÑO */
-
-.contenedor-mision-vision .tarjeta {
-
-    height: 100%;
-
-    padding: 35px 45px 25px;
-
-    box-sizing: border-box;
-
-}
-
-/* REDUCIR ESPACIOS INTERNOS */
-
-.contenedor-mision-vision .numero {
-
-    margin-bottom: 12px;
-
-}
-
-.contenedor-mision-vision .tarjeta h3 {
-
-    margin-bottom: 18px;
-
-}
-
-/* AJUSTAR LOS PARRAFOS */
-
-.contenedor-mision-vision .tarjeta p {
-
-    margin-bottom: 12px;
-
-    line-height: 1.75;
-
-    text-align: justify;
-
-    hyphens: auto;
-
-}
-
-/* ELIMINAR ESPACIO DEL ULTIMO PARRAFO */
-
-.contenedor-mision-vision .tarjeta p:last-child {
-
-    margin-bottom: 0;
 
 }
 
 
 /* =====================================
-   RESPONSIVE TABLETS Y CELULARES
+   RESPONSIVE CELULARES
+   HASTA 480PX
 ===================================== */
-
-@media (max-width: 900px) {
-
-    .contenedor-mision-vision {
-
-        grid-template-columns: 1fr;
-
-        gap: 25px;
-
-    }
-
-    .contenedor-mision-vision .tarjeta {
-
-        height: auto;
-
-        padding: 30px 28px 25px;
-
-    }
-
-    .contenedor-mision-vision .tarjeta p {
-
-        font-size: 16px;
-
-        line-height: 1.7;
-
-    }
-
-}
-
-
-/* CELULARES PEQUEÑOS */
 
 @media (max-width: 480px) {
 
+    header {
+        padding: 15px 5%;
+    }
+
+    .logo img {
+        height: 38px;
+    }
+
+    .logo h2 {
+        font-size: 16px;
+    }
+
+    .titulo-seccion h2 {
+        font-size: 32px;
+    }
+
+    .titulo-seccion p {
+        font-size: 16px;
+    }
+
     .contenedor-mision-vision {
-
         gap: 20px;
-
     }
 
     .contenedor-mision-vision .tarjeta {
-
         padding: 25px 22px 22px;
-
     }
 
     .contenedor-mision-vision .tarjeta h3 {
-
         font-size: 28px;
-
     }
 
     .contenedor-mision-vision .tarjeta p {
-
         font-size: 15px;
-
         line-height: 1.65;
+    }
 
+    .foto-directivo {
+        height: 380px;
+    }
+
+    .informacion-directivo {
+        padding: 30px 25px;
+    }
+
+    .informacion-directivo h3 {
+        font-size: 28px;
+    }
+
+    .informacion-directivo p {
+        font-size: 16px;
+    }
+
+    .contacto h2 {
+        font-size: 35px;
+    }
+
+    .contacto p {
+        font-size: 17px;
+    }
+
+    footer {
+        padding: 50px 6% 25px;
+    }
+
+    .footer-logo {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .footer-logo h3 {
+        font-size: 28px;
+        font-family: 'Gliker', sans-serif;
+    }
+
+    .redes {
+        gap: 12px;
+    }
+
+    .redes a {
+        width: 48px;
+        height: 48px;
     }
 
 }
+
+
+/* =====================================
+   CELULARES MUY PEQUEÑOS
+   HASTA 360PX
+===================================== */
+
+@media (max-width: 360px) {
+
+    .contenedor-valores {
+        grid-template-columns: 1fr;
+    }
+
+    .tarjeta-valor,
+    .tarjeta-valor:last-child {
+        width: min(100%, 260px);
+        height: 240px;
+        grid-column: auto;
+        justify-self: center;
+    }
+
+}
+
+
+/* =====================================
+   FIN DEL CSS MAGNIA
+===================================== */
