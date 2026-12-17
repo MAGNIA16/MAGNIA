@@ -28,6 +28,57 @@ content="consultoría empresarial, asesoría jurídica, marketing digital, SG-SS
     
 </head>
 
+<!-- =====================================
+     MAGNIA - CARRUSEL INFINITO
+===================================== -->
+
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+
+    const pista = document.querySelector(".clientes-pista");
+
+    if (!pista) return;
+
+    // Obtener solamente los 12 clientes originales
+    const clientes = Array.from(pista.children);
+
+    // Duplicar los 12 clientes
+    clientes.forEach(function(cliente) {
+
+        const copia = cliente.cloneNode(true);
+
+        copia.setAttribute("aria-hidden", "true");
+
+        pista.appendChild(copia);
+
+    });
+
+    // Calcular la distancia real del primer grupo
+    function calcularDistancia() {
+
+        const primerCliente = pista.children[0];
+        const primerDuplicado = pista.children[clientes.length];
+
+        if (!primerCliente || !primerDuplicado) return;
+
+        const distancia =
+            primerDuplicado.offsetLeft - primerCliente.offsetLeft;
+
+        pista.style.setProperty(
+            "--distancia-carrusel",
+            distancia + "px"
+        );
+
+    }
+
+    // Calcular al cargar
+    calcularDistancia();
+
+    // Recalcular al cambiar el tamaño de pantalla
+    window.addEventListener("resize", calcularDistancia);
+
+});
+</script>
 
 <body>
 
@@ -114,7 +165,7 @@ content="consultoría empresarial, asesoría jurídica, marketing digital, SG-SS
 
     <!-- SECCIÓN QUIÉNES SOMOS -->
 
-    <section class="nosotros">
+<section class="nosotros">
 
     <div class="contenedor-nosotros">
 
@@ -123,23 +174,15 @@ content="consultoría empresarial, asesoría jurídica, marketing digital, SG-SS
             <h2>Quiénes somos</h2>
 
             <p>
-                MAGNIA Soluciones Empresariales S.A.S. es una firma de consultoría empresarial integral que impulsa el crecimiento, la evolución y la sostenibilidad de las organizaciones mediante soluciones estratégicas, tecnológicas y multidisciplinarias.
-            </p>
-
-            <p>
-                Acompañamos a las empresas en el fortalecimiento de su gestión, la optimización de procesos, la transformación digital y el cumplimiento normativo, integrando conocimientos en estrategia empresarial, gestión administrativa, contable, jurídica, marketing digital, posicionamiento SEO, SG-SST, inteligencia artificial, automatización y analítica de datos.
-            </p>
-
-            <p>
-                Nuestro enfoque se basa en comprender las necesidades de cada organización, identificar oportunidades de mejora, anticipar riesgos y desarrollar soluciones que faciliten la toma de decisiones, fortalezcan el control interno, mejoren la presencia digital y generen valor empresarial.
-            </p>
-
-            <p>
-                En MAGNIA conectamos conocimiento, innovación y estrategia para transformar desafíos en oportunidades y construir empresas más eficientes, competitivas, visibles y preparadas para el futuro.
-            </p>
-
-            <p>
-                Somos el aliado estratégico de las empresas que quieren evolucionar.
+                MAGNIA Soluciones Empresariales S.A.S. es una firma de
+                consultoría integral que impulsa el crecimiento y la
+                transformación de las organizaciones mediante soluciones
+                estratégicas, tecnológicas y multidisciplinarias.
+                Integramos conocimiento, innovación y experiencia en
+                gestión empresarial, asesoría jurídica, marketing y
+                transformación digital para optimizar procesos,
+                fortalecer la competitividad y convertir desafíos
+                en oportunidades.
             </p>
 
         </div>
@@ -147,6 +190,87 @@ content="consultoría empresarial, asesoría jurídica, marketing digital, SG-SS
         <div class="imagen-nosotros">
 
             <img src="img/quienessomos.png" alt="Quiénes Somos">
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- =====================================
+     MAGNIA - NUESTROS CLIENTES
+===================================== -->
+
+<section class="clientes" aria-labelledby="titulo-clientes">
+
+    <div class="clientes-contenedor">
+
+        <span class="clientes-etiqueta">
+            ALIANZAS QUE GENERAN CONFIANZA
+        </span>
+
+        <h2 id="titulo-clientes">
+            Nuestros <span>clientes</span>
+        </h2>
+
+        <p class="clientes-descripcion">
+            Empresas que confían en MAGNIA para acompañar
+            su crecimiento y transformación.
+        </p>
+
+        <div class="clientes-carrusel" aria-label="Carrusel de clientes">
+
+            <div class="clientes-pista">
+
+                <div class="cliente-slide">
+                    <img src="img/Petglobe.jpeg" alt="Pet Globe Express">
+                </div>
+
+                <div class="cliente-slide">
+                    <img src="img/Josedealtamirano.jpeg" alt="José de Altamirano">
+                </div>
+
+                <div class="cliente-slide">
+                    <img src="img/Amavi.jpeg" alt="Amavi">
+                </div>
+
+                <div class="cliente-slide">
+                    <img src="img/Colchas.jpeg" alt="Colchas">
+                </div>
+
+                <div class="cliente-slide">
+                    <img src="img/Milechona.jpeg" alt="Mi Lechona">
+                </div>
+
+                <div class="cliente-slide">
+                    <img src="img/Perruanas.jpeg" alt="Peruanas">
+                </div>
+
+                <div class="cliente-slide">
+                    <img src="img/Pointer.jpeg" alt="Pointer">
+                </div>
+
+                <div class="cliente-slide">
+                    <img src="img/Pulis.jpeg" alt="Pulis">
+                </div>
+
+                <div class="cliente-slide">
+                    <img src="img/Solarcapital.jpeg" alt="Solar Capital">
+                </div>
+
+                <div class="cliente-slide">
+                    <img src="img/Ti360.jpeg" alt="TI360">
+                </div>
+
+                <div class="cliente-slide">
+                    <img src="img/Ultratic.jpeg" alt="Ultratic">
+                </div>
+
+                <div class="cliente-slide">
+                    <img src="img/Vilu.jpeg" alt="Vilu">
+                </div>
+
+            </div>
 
         </div>
 
