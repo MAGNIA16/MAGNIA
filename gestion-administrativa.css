@@ -1,0 +1,454 @@
+/* =====================================
+   MAGNIA - GESTIÓN ADMINISTRATIVA
+===================================== */
+
+@import url("quienes-somos.css");
+
+
+/* =====================================
+   HERO GESTIÓN ADMINISTRATIVA
+===================================== */
+
+.hero-gestion {
+    position: relative;
+    isolation: isolate;
+
+    width: 100%;
+    min-height: 550px;
+
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+
+    background-image: url("img/Gestionadministrativa.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-color: #083A38;
+
+    padding: 85px 8%;
+    color: white;
+    text-align: left;
+    overflow: hidden;
+}
+
+
+/* DEGRADADO */
+
+.hero-gestion::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+
+    background: linear-gradient(
+        90deg,
+        rgba(8,58,56,0.96) 0%,
+        rgba(8,58,56,0.90) 25%,
+        rgba(8,58,56,0.65) 40%,
+        rgba(8,58,56,0.15) 50%,
+        rgba(8,58,56,0) 60%
+    );
+
+    pointer-events: none;
+}
+
+
+/* TEXTO DEL HERO */
+
+.hero-gestion .hero-contenido {
+    position: relative;
+    z-index: 1;
+
+    width: 100%;
+    max-width: 600px;
+    margin: 0;
+    text-align: left;
+}
+
+.hero-gestion .subtitulo {
+    display: block;
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 3px;
+    color: #9CCB3B;
+    margin-bottom: 25px;
+}
+
+.hero-gestion h1 {
+    font-family: 'Gliker', sans-serif;
+    font-size: clamp(40px, 4.5vw, 62px);
+    line-height: 1.1;
+    margin-bottom: 25px;
+    color: white;
+}
+
+.hero-gestion h1 span {
+    font-family: 'Gliker', sans-serif;
+    color: #9CCB3B;
+}
+
+.hero-gestion p {
+    font-size: 18px;
+    line-height: 1.7;
+    color: white;
+    max-width: 550px;
+    margin: 0;
+}
+
+
+/* =====================================
+   INTRODUCCIÓN
+===================================== */
+
+.introduccion-gestion {
+    background: #F5F9F7;
+    padding: 65px 8% 35px;
+}
+
+.introduccion-gestion .titulo-seccion {
+    margin-bottom: 0;
+}
+
+.introduccion-gestion h2 span {
+    font-family: 'Gliker', sans-serif;
+    color: #9CCB3B;
+}
+
+
+/* =====================================
+   SERVICIO PRINCIPAL
+===================================== */
+
+.servicios-gestion {
+    background: white;
+    padding: 65px 8%;
+}
+
+.servicio-bloque {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1.2fr);
+
+    max-width: 1250px;
+    margin: 0 auto;
+
+    background: #F5F9F7;
+    border-radius: 25px;
+    overflow: hidden;
+
+    box-shadow: 0 15px 40px rgba(0,0,0,0.08);
+}
+
+.servicio-imagen {
+    width: 100%;
+    min-height: 440px;
+    overflow: hidden;
+    background: #0D3B39;
+}
+
+.servicio-imagen img {
+    display: block;
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+    object-position: center;
+
+    transition: transform 0.6s ease;
+}
+
+.servicio-bloque:hover .servicio-imagen img {
+    transform: scale(1.04);
+}
+
+.servicio-informacion {
+    padding: 55px;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.servicio-informacion .etiqueta {
+    color: #176E74;
+    font-size: 13px;
+    font-weight: 800;
+    letter-spacing: 3px;
+}
+
+.servicio-informacion h2 {
+    font-family: 'Gliker', sans-serif;
+    font-size: 38px;
+    color: #0D3B39;
+    margin: 20px 0;
+    line-height: 1.2;
+}
+
+.servicio-informacion h2 span {
+    font-family: 'Gliker', sans-serif;
+    color: #176E74;
+}
+
+.servicio-informacion .linea-verde {
+    width: 70px;
+    height: 5px;
+    background: #9CCB3B;
+    border-radius: 10px;
+    margin-bottom: 25px;
+}
+
+.servicio-informacion p {
+    font-size: 17px;
+    line-height: 1.85;
+    color: #444;
+    text-align: justify;
+    hyphens: auto;
+    margin-bottom: 18px;
+}
+
+
+/* =====================================
+   ÁREAS DE GESTIÓN
+===================================== */
+
+.areas-gestion {
+    background: #F5F9F7;
+    padding: 65px 8%;
+}
+
+.areas-gestion .titulo-seccion h2 span {
+    font-family: 'Gliker', sans-serif;
+    color: #9CCB3B;
+}
+
+.contenedor-areas {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 25px;
+    max-width: 1250px;
+    margin: auto;
+}
+
+.area-tarjeta {
+    background: white;
+    border-radius: 20px;
+    padding: 35px 30px;
+    border-top: 5px solid #9CCB3B;
+    box-shadow: 0 12px 30px rgba(0,0,0,0.07);
+}
+
+.area-numero {
+    font-family: 'Gliker', sans-serif;
+    font-size: 35px;
+    color: #176E74;
+    margin-bottom: 20px;
+}
+
+.area-tarjeta h3 {
+    font-family: 'Gliker', sans-serif;
+    font-size: 24px;
+    color: #0D3B39;
+    margin-bottom: 18px;
+}
+
+.area-tarjeta p {
+    font-size: 16px;
+    line-height: 1.8;
+    color: #444;
+    text-align: left;
+}
+
+
+/* =====================================
+   RESPONSIVE TABLETS
+===================================== */
+
+@media (max-width: 900px) {
+
+    .hero-gestion {
+        min-height: 480px;
+        padding: 70px 6%;
+        background-position: 55% center;
+    }
+
+    .hero-gestion::before {
+        background: linear-gradient(
+            90deg,
+            rgba(8,58,56,0.96) 0%,
+            rgba(8,58,56,0.85) 35%,
+            rgba(8,58,56,0.40) 65%,
+            rgba(8,58,56,0.05) 100%
+        );
+    }
+
+    .hero-gestion .hero-contenido {
+        max-width: 480px;
+    }
+
+    .hero-gestion h1 {
+        font-size: 44px;
+    }
+
+    .introduccion-gestion {
+        padding: 55px 6% 30px;
+    }
+
+    .servicios-gestion {
+        padding: 45px 6%;
+    }
+
+    .servicio-bloque {
+        grid-template-columns: 1fr;
+    }
+
+    .servicio-imagen {
+        min-height: 0;
+        height: 380px;
+    }
+
+    .servicio-informacion {
+        padding: 40px;
+    }
+
+    .contenedor-areas {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+}
+
+
+/* =====================================
+   RESPONSIVE CELULARES
+===================================== */
+
+@media (max-width: 600px) {
+
+    .hero-gestion {
+        min-height: 450px;
+        padding: 70px 6%;
+        justify-content: center;
+        background-position: center;
+    }
+
+    .hero-gestion::before {
+        background: linear-gradient(
+            180deg,
+            rgba(8,58,56,0.35) 0%,
+            rgba(8,58,56,0.65) 45%,
+            rgba(8,58,56,0.95) 100%
+        );
+    }
+
+    .hero-gestion .hero-contenido {
+        max-width: 100%;
+        margin: 0 auto;
+        text-align: center;
+    }
+
+    .hero-gestion .subtitulo {
+        font-size: 10px;
+        letter-spacing: 2px;
+    }
+
+    .hero-gestion h1 {
+        font-size: clamp(30px, 8vw, 40px);
+        line-height: 1.15;
+        overflow-wrap: anywhere;
+    }
+
+    .hero-gestion p {
+        font-size: 16px;
+        line-height: 1.6;
+        margin: 0 auto;
+    }
+
+    .introduccion-gestion {
+        padding: 45px 6% 25px;
+    }
+
+    .servicios-gestion {
+        padding: 35px 6%;
+    }
+
+    .servicio-bloque {
+        border-radius: 20px;
+    }
+
+    .servicio-imagen {
+        height: 270px;
+    }
+
+    .servicio-informacion {
+        padding: 30px 25px;
+    }
+
+    .servicio-informacion .etiqueta {
+        font-size: 11px;
+        letter-spacing: 2px;
+    }
+
+    .servicio-informacion h2 {
+        font-size: 28px;
+    }
+
+    .servicio-informacion p {
+        font-size: 15px;
+        line-height: 1.7;
+    }
+
+    .areas-gestion {
+        padding: 45px 6%;
+    }
+
+    .contenedor-areas {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .area-tarjeta {
+        padding: 30px 25px;
+    }
+
+    .area-tarjeta h3 {
+        font-size: 22px;
+    }
+
+}
+
+
+/* =====================================
+   FOOTER GLIKER
+===================================== */
+
+footer .footer-logo h3 {
+    font-family: 'Gliker', sans-serif !important;
+}
+
+
+/* =====================================
+   MENU HAMBURGUESA
+===================================== */
+
+.menu-toggle {
+    font-size: 38px;
+    font-weight: normal;
+    color: #222;
+    background: transparent;
+    border: none;
+    padding: 0 10px 0 0;
+    margin-left: auto;
+    cursor: pointer;
+    line-height: 1;
+}
+
+@media (min-width: 901px) {
+    .menu-toggle {
+        display: none;
+    }
+}
+
+@media (max-width: 900px) {
+    .menu-toggle {
+        display: block;
+    }
+}
