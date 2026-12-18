@@ -484,3 +484,36 @@
     }
 
 }
+
+/* =====================================
+   MAGNIA - MENU HAMBURGUESA
+   MISMO ESTILO DEL INDEX
+===================================== */
+
+.menu-toggle {
+    font-size: 38px;
+    font-weight: normal;
+    color: #222;
+    background: transparent;
+    border: none;
+    padding: 0 10px 0 0;
+    margin-left: auto;
+    cursor: pointer;
+    line-height: 1;
+}
+
+/* COMPUTADORES */
+
+@media (min-width: 901px) {
+    .menu-toggle {
+        display: none;
+    }
+}
+
+/* TABLETS Y CELULARES */
+
+@media (max-width: 900px) {
+    .menu-toggle {
+        display: block;
+    }
+}
